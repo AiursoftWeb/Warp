@@ -345,7 +345,7 @@ public class MoreWarpViewsTests : FunctionalTestBase
         Assert.AreEqual(HttpStatusCode.NoContent, resNotFoundDelete.StatusCode);
 
         // Post Delete API Key now that API calls are done
-        var deleteToken = await GetAntiCsrfToken("/ApiKey");
+        var deleteToken = await GetAntiCsrfToken($"/ApiKey/Delete/{keyId}");
         var deletePostResp = await Http.PostAsync($"/ApiKey/Delete/{keyId}", new FormUrlEncodedContent(new Dictionary<string, string>
         {
             { "__RequestVerificationToken", deleteToken }

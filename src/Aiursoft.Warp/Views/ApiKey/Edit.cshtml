@@ -1,0 +1,99 @@
+@using Aiursoft.WebTools
+@model Aiursoft.Warp.Models.ApiKeyViewModels.EditViewModel
+@{
+    var displayPrefix = !string.IsNullOrEmpty(Model.Prefix) ? Model.Prefix : "****";
+}
+
+<div class="container-fluid p-0">
+    <div class="row mb-3">
+        <div class="col-auto">
+            <h1 class="h3 mb-1">@Localizer["Edit API Key"]</h1>
+            <p class="text-muted mb-0">@Localizer["Update key name or expiration time without rotating the secret."]</p>
+        </div>
+    </div>
+
+    <div class="row g-3">
+        <div class="col-md-8 col-lg-5">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">@Localizer["Key Details"]</h5>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Edit" asp-route-id="@Model.Id" method="post">
+                        @Html.AntiForgeryToken()
+                        <input asp-for="Id" type="hidden" />
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label">@Localizer["Friendly Name"]</label>
+                            <input asp-for="Name" class="form-control" maxlength="100" autofocus />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="ExpirationTime" class="form-label">@Localizer["Expiration Time"]</label>
+                            <input asp-for="ExpirationTime" type="datetime-local"
+                                   asp-format="{0:yyyy-MM-ddTHH:mm:ss}"
+                                   class="form-control" data-utc-input data-quick-expire-target />
+                            <span asp-validation-for="ExpirationTime" class="text-danger"></span>
+                            <partial name="_UtcInput" />
+                            <div class="d-flex flex-wrap gap-1 mb-2">
+                                <button type="button" class="btn btn-sm btn-outline-secondary" data-set-expire-days="30">@Localizer["+30 Days"]</button>
+                                <button type="button" class="btn btn-sm btn-outline-secondary" data-set-expire-days="365">@Localizer["+1 Year"]</button>
+                                <button type="button" class="btn btn-sm btn-outline-secondary" data-set-expire-days="3650">@Localizer["+10 Years"]</button>
+                                <button type="button" class="btn btn-sm btn-outline-secondary" data-set-expire-days="36500">@Localizer["+100 Years"]</button>
+                            </div>
+                            <div class="form-text">@Localizer["Expiration is required and cannot exceed 100 years from now."]</div>
+                            @if (Model.HadNoExpiration)
+                            {
+                                <div class="form-text text-warning">@Localizer["This legacy key currently has no expiration date. Saving will apply the expiration time shown above."]</div>
+                            }
+                        </div>
+                        <p class="text-muted small mb-3">@Localizer["Saving keeps the same key. Existing integrations do not need to update their X-API-Key header."]</p>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="align-middle me-1" data-lucide="save" aria-hidden="true"></i>
+                                @Localizer["Save Changes"]
+                            </button>
+                            <a asp-action="Index" class="btn btn-outline-secondary">@Localizer["Cancel"]</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-8 col-lg-5">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">@Localizer["Key Summary"]</h5>
+                </div>
+                <div class="card-body">
+                    <dl class="row mb-0 small">
+                        <dt class="col-5 text-muted">@Localizer["Key Prefix"]</dt>
+                        <dd class="col-7"><code>@(displayPrefix)&#8230;</code></dd>
+
+                        <dt class="col-5 text-muted">@Localizer["Created"]</dt>
+                        <dd class="col-7"><label class="mb-0" data-utc-time="@Model.CreationTime.ToHtmlDateTime()"></label></dd>
+
+                        <dt class="col-5 text-muted">@Localizer["Last Used"]</dt>
+                        <dd class="col-7">
+                            @if (Model.LastUsedAt.HasValue)
+                            {
+                                <label class="mb-0" data-utc-time="@Model.LastUsedAt.Value.ToHtmlDateTime()"></label>
+                            }
+                            else
+                            {
+                                <span class="text-muted">@Localizer["Never"]</span>
+                            }
+                        </dd>
+
+                        <dt class="col-5 text-muted mb-0">@Localizer["Total Calls"]</dt>
+                        <dd class="col-7 mb-0 fw-semibold">@Model.TotalUses.ToString("N0")</dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/scripts/api-keys.js" asp-append-version="true"></script>
+}

@@ -7,7 +7,7 @@ public class IndexViewModel : UiStackLayoutViewModel
 {
     public IndexViewModel()
     {
-        PageTitle = "My API Keys";
+        PageTitle = "API Keys";
     }
 
     public List<WarpApiKey> ApiKeys { get; set; } = new();
