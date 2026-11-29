@@ -21,14 +21,53 @@
       <data name="API Key" xml:space="preserve">
     <value>Khóa API</value>
   </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>Khóa API</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>Khóa API đã bị thu hồi.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>Đã cập nhật khóa API.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Phân trang khóa API</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Hành động</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Đang hoạt động</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Khóa hoạt động</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tất cả</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>Bạn có chắc chắn muốn xóa khóa API này không?</value>
   </data>
+  <data name="Automate short links with personal API keys" xml:space="preserve">
+    <value>Tự động hóa liên kết ngắn với khóa API cá nhân</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Xóa bộ lọc</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sắp xếp cột</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Tạo Khóa Mới</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Tạo Khóa Đầu Tiên Của Bạn</value>
+  </data>
+  <data name="Create a personal API key to authenticate scripts, bots, or services against /api/links using the X-API-Key header." xml:space="preserve">
+    <value>Tạo một khóa API cá nhân để xác thực các script, bot hoặc dịch vụ với /api/links bằng tiêu đề X-API-Key.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Đã tạo</value>
@@ -36,11 +75,38 @@
   <data name="Delete" xml:space="preserve">
     <value>Xóa</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Chỉnh sửa</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Đã hết hạn</value>
+  </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>Khóa hết hạn</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Hết hạn</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Sắp hết hạn</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Sắp hết hạn nhất</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Lọc theo trạng thái</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Lần sử dụng cuối</value>
+  </data>
+  <data name="Manage personal Warp API keys to create, inspect, update, and delete short links via X-API-Key." xml:space="preserve">
+    <value>Quản lý các khóa API Warp cá nhân để tạo, kiểm tra, cập nhật và xóa các liên kết ngắn thông qua X-API-Key.</value>
+  </data>
   <data name="Manage your API keys" xml:space="preserve">
     <value>Quản lý khóa API của bạn</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Nhiều cuộc gọi nhất</value>
   </data>
   <data name="My API Keys" xml:space="preserve">
     <value>Khóa API Của Tôi</value>
@@ -48,11 +114,53 @@
   <data name="Name" xml:space="preserve">
     <value>Tên</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Tên / Khóa</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>Không bao giờ</value>
   </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Mới nhất trước</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Tiếp theo</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Không có khóa API nào khớp với bộ lọc hiện tại của bạn.</value>
+  </data>
+  <data name="Personal API keys grant access only to short links owned by your account. To rotate a key without downtime, create a replacement, update your client, and then delete the old key." xml:space="preserve">
+    <value>Khóa API cá nhân chỉ cấp quyền truy cập vào các liên kết ngắn thuộc tài khoản của bạn. Để xoay vòng khóa mà không gây gián đoạn, hãy tạo một khóa thay thế, cập nhật client của bạn, sau đó xóa khóa cũ.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Trước</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Đã dùng gần đây</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Tìm kiếm khóa API</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Tìm kiếm tên hoặc tiền tố...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sắp xếp khóa API</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Trạng thái / Hết hạn</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Tổng số cuộc gọi</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Lượt sử dụng</value>
+  </data>
   <data name="You don&apos;t have any API keys yet." xml:space="preserve">
     <value>Bạn chưa có khóa API nào.</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>Khóa API của bạn</value>
   </data>
 
 </root>

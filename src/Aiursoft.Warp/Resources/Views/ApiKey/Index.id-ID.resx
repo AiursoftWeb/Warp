@@ -21,14 +21,53 @@
       <data name="API Key" xml:space="preserve">
     <value>Kunci API</value>
   </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>Kunci API</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>Kunci API dicabut.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>Kunci API diperbarui.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Paging kunci API</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Aksi</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Kunci Aktif</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Semua</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>Apakah Anda yakin ingin menghapus kunci API ini?</value>
   </data>
+  <data name="Automate short links with personal API keys" xml:space="preserve">
+    <value>Otomatiskan tautan pendek dengan kunci API pribadi</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Hapus Filter</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Urutan Kolom</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Buat Kunci Baru</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Buat Kunci Pertama Anda</value>
+  </data>
+  <data name="Create a personal API key to authenticate scripts, bots, or services against /api/links using the X-API-Key header." xml:space="preserve">
+    <value>Buat kunci API pribadi untuk mengautentikasi skrip, bot, atau layanan terhadap /api/links menggunakan header X-API-Key.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Dibuat</value>
@@ -36,11 +75,38 @@
   <data name="Delete" xml:space="preserve">
     <value>Hapus</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Ubah</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Kedaluwarsa</value>
+  </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>Kunci Kedaluwarsa</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Kedaluwarsa</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Segera Kedaluwarsa</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Yang Akan Kedaluwarsa Tercepat</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Saring berdasarkan status</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Terakhir Dipakai</value>
+  </data>
+  <data name="Manage personal Warp API keys to create, inspect, update, and delete short links via X-API-Key." xml:space="preserve">
+    <value>Kelola kunci API Warp pribadi untuk membuat, memeriksa, memperbarui, dan menghapus tautan pendek melalui X-API-Key.</value>
+  </data>
   <data name="Manage your API keys" xml:space="preserve">
     <value>Kelola kunci API Anda</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Panggilan Terbanyak</value>
   </data>
   <data name="My API Keys" xml:space="preserve">
     <value>Kunci API Saya</value>
@@ -48,11 +114,53 @@
   <data name="Name" xml:space="preserve">
     <value>Nama</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Nama / Kunci</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>Tidak Pernah</value>
   </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Terbaru Dulu</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Berikutnya</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Tidak ada kunci API yang cocok dengan filter Anda saat ini.</value>
+  </data>
+  <data name="Personal API keys grant access only to short links owned by your account. To rotate a key without downtime, create a replacement, update your client, and then delete the old key." xml:space="preserve">
+    <value>Kunci API pribadi hanya memberikan akses ke tautan pendek yang dimiliki oleh akun Anda. Untuk merotasi kunci tanpa waktu henti, buat pengganti, perbarui klien Anda, lalu hapus kunci lama.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Sebelumnya</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Baru Saja Digunakan</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Cari kunci API</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Cari nama atau awalan...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Urutkan kunci API</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Kedaluwarsa</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total Panggilan</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Penggunaan</value>
+  </data>
   <data name="You don&apos;t have any API keys yet." xml:space="preserve">
     <value>Anda belum memiliki kunci API apa pun.</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>Kunci API Anda</value>
   </data>
 
 </root>

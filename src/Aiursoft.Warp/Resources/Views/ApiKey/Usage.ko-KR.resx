@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>API 키가 생성되었습니다!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>활성</value>
+  </data>
+  <data name="Authenticate requests to /api/links by passing this key in the X-API-Key HTTP header." xml:space="preserve">
+    <value>이 키를 X-API-Key HTTP 헤더에 전달하여 /api/links 요청을 인증합니다.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>API 키로 돌아가기</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>클립보드에 복사되었습니다.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>복사 실패. 수동으로 복사하세요.</value>
+  </data>
+  <data name="Create a Short Link (curl)" xml:space="preserve">
+    <value>짧은 링크 생성 (curl)</value>
+  </data>
+  <data name="Create a new short link owned by your account using POST /api/links." xml:space="preserve">
+    <value>POST /api/links를 사용하여 계정 소유의 새 짧은 링크를 생성합니다.</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>편집</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>만료됨</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>만료일</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>곧 만료됨</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>키 접두사</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>마지막 사용</value>
+  </data>
+  <data name="List Your Links (curl)" xml:space="preserve">
+    <value>링크 목록 보기 (curl)</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>새 API 키를 지금 복사하세요. 다시 볼 수 없습니다!</value>
+  </data>
+  <data name="Retrieve all short links created under your account with GET /api/links." xml:space="preserve">
+    <value>GET /api/links로 계정에서 생성된 모든 짧은 링크를 가져옵니다.</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>키를 수동으로 선택하여 복사하세요.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>1회만 표시됨</value>
+  </data>
+  <data name="Store this secret in your password manager or CI/CD masked variables. Never embed keys in URLs, source control, or logs." xml:space="preserve">
+    <value>이 시크릿은 비밀번호 관리자나 CI/CD 마스킹된 변수에 저장하세요. 키를 URL, 소스 컨트롤, 로그에 직접 포함하지 마세요.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>총 호출 수</value>
+  </data>
+  <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
+    <value>링크 업데이트 및 삭제 (Shell)</value>
+  </data>
+  <data name="Use environment variables to update or remove individual short links via PATCH and DELETE." xml:space="preserve">
+    <value>환경 변수를 사용하여 PATCH 및 DELETE로 개별 짧은 링크를 업데이트하거나 삭제합니다.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>새로운 API 키</value>
+  </data>
+
+</root>

@@ -21,14 +21,53 @@
       <data name="API Key" xml:space="preserve">
     <value>API ključ</value>
   </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>API ključevi</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API ključ je opozvan.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>API ključ je ažuriran.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Paginacija API ključeva</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Akcije</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktivan</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Aktivni ključevi</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Sve</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>Jeste li sigurni da želite obrisati ovaj API ključ?</value>
   </data>
+  <data name="Automate short links with personal API keys" xml:space="preserve">
+    <value>Automatizirajte kratke veze s osobnim API ključevima</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Očisti filtre</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zatvori</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Razvrstavanje stupaca</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Stvori novi ključ</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Izradite svoju prvu ključ</value>
+  </data>
+  <data name="Create a personal API key to authenticate scripts, bots, or services against /api/links using the X-API-Key header." xml:space="preserve">
+    <value>Izradite osobni API ključ za autenticiranje skripti, botova ili usluga prema /api/links pomoću zaglavlja X-API-Key.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Kreirano</value>
@@ -36,11 +75,38 @@
   <data name="Delete" xml:space="preserve">
     <value>Obriši</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Uredi</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Isteklo</value>
+  </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>Istečeni ključevi</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Istječe</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Istječe uskoro</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Najbrže ističe</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtriraj po statusu</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Zadnje korišteno</value>
+  </data>
+  <data name="Manage personal Warp API keys to create, inspect, update, and delete short links via X-API-Key." xml:space="preserve">
+    <value>Upravljajte osobnim Warp API ključevima za stvaranje, pregled, ažuriranje i brisanje kratkih poveznica putem X-API-Key.</value>
+  </data>
   <data name="Manage your API keys" xml:space="preserve">
     <value>Upravljajte svojim API ključevima</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Najviše poziva</value>
   </data>
   <data name="My API Keys" xml:space="preserve">
     <value>Moje API ključevi</value>
@@ -48,11 +114,53 @@
   <data name="Name" xml:space="preserve">
     <value>Naziv</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Naziv / Ključ</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>Nikada</value>
   </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Najnovije prvo</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Sljedeće</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Nijedan API ključ ne odgovara vašem trenutnom filtru.</value>
+  </data>
+  <data name="Personal API keys grant access only to short links owned by your account. To rotate a key without downtime, create a replacement, update your client, and then delete the old key." xml:space="preserve">
+    <value>Osobne API ključeve daju pristup samo prečacima koje posjeduje vaš račun. Da biste rotirali ključ bez prekida usluge, kreirajte zamjenski ključ, ažurirajte klijenta, a zatim obrišite stari ključ.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Prethodna</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Nedavno korišteno</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Pretraži API ključeve</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Pretraži naziv ili prefiks...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sortiraj API ključeve</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Istječe</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Ukupni pozivi</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Korištenje</value>
+  </data>
   <data name="You don&apos;t have any API keys yet." xml:space="preserve">
     <value>Trenutno nemate nijedan API ključ.</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>Vaši API ključevi</value>
   </data>
 
 </root>

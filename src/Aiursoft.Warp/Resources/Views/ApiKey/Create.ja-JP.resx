@@ -18,8 +18,32 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to List" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>1日</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1ヶ月</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1週間</value>
+  </data>
+  <data name="1 Year" xml:space="preserve">
+    <value>1年</value>
+  </data>
+  <data name="10 Years" xml:space="preserve">
+    <value>10年</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100年</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>このキーがどこで使用されているかを識別するために役立つ名前です。</value>
+  </data>
+  <data name="Back to List" xml:space="preserve">
     <value>リストに戻る</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>キャンセル</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>作成</value>
@@ -27,11 +51,35 @@
   <data name="Create API Key" xml:space="preserve">
     <value>APIキーを作成</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>新しいAPIキーを作成</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>有効期限</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>表示名</value>
+  </data>
+  <data name="Generate Key" xml:space="preserve">
+    <value>キーを生成</value>
+  </data>
+  <data name="Generate a personal credential to manage your Warp short links over the HTTP API." xml:space="preserve">
+    <value>HTTP API経由でWarpの短縮リンクを管理するための個人用認証情報を生成します。</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>キーは自動的に期限切れになります（最大100年）。キーのローテーションなしで、後から有効期限を調整できます。</value>
+  </data>
   <data name="Leave empty for no expiration." xml:space="preserve">
     <value>有効期限を設定しない場合は空欄のままにしてください。</value>
   </data>
   <data name="New API Key Details" xml:space="preserve">
     <value>新しいAPIキーの詳細</value>
+  </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>新しいキーの詳細</value>
+  </data>
+  <data name="e.g. Marketing Automation, Docs Bot" xml:space="preserve">
+    <value>例：マーケティングオートメーション、ドキュメントボット</value>
   </data>
   <data name="e.g. My App" xml:space="preserve">
     <value>例: My App</value>

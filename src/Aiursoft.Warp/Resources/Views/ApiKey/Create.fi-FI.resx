@@ -18,8 +18,32 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to List" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>1 päivä</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1 kuukausi</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1 viikko</value>
+  </data>
+  <data name="1 Year" xml:space="preserve">
+    <value>1 Vuosi</value>
+  </data>
+  <data name="10 Years" xml:space="preserve">
+    <value>10 vuotta</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 vuotta</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Nimi, joka auttaa sinua tunnistamaan, missä avainta käytetään.</value>
+  </data>
+  <data name="Back to List" xml:space="preserve">
     <value>Takaisin listaan</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Peruuta</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>Luo</value>
@@ -27,11 +51,35 @@
   <data name="Create API Key" xml:space="preserve">
     <value>Luo API-avain</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>Luo uusi API-avain</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>Vanhentuminen</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Kuvaava nimi</value>
+  </data>
+  <data name="Generate Key" xml:space="preserve">
+    <value>Luo avain</value>
+  </data>
+  <data name="Generate a personal credential to manage your Warp short links over the HTTP API." xml:space="preserve">
+    <value>Luo henkilökohtainen todennusavain Warp-lyhytelinkkiesi hallintaa varten HTTP API:n kautta.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Avaimet vanhentuvat automaattisesti (enintään 100 vuotta). Voit myöhemmin säätää vanhenemisajan ilman, että avainta vaihdetaan.</value>
+  </data>
   <data name="Leave empty for no expiration." xml:space="preserve">
     <value>Jätä tyhjäksi, jos avain ei vanhene.</value>
   </data>
   <data name="New API Key Details" xml:space="preserve">
     <value>Uuden API-avaimen tiedot</value>
+  </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>Uuden avaimen tiedot</value>
+  </data>
+  <data name="e.g. Marketing Automation, Docs Bot" xml:space="preserve">
+    <value>esim. Markkinointiautomaatio, Docs Bot</value>
   </data>
   <data name="e.g. My App" xml:space="preserve">
     <value>esim. Oma sovellukseni</value>

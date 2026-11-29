@@ -21,8 +21,20 @@
       <data name="Expiration" xml:space="preserve">
     <value>Vanhentuminen</value>
   </data>
+  <data name="Expiration must be between {1} day and 100 years ({2} days)." xml:space="preserve">
+    <value>Vanhenemisaika on oltava välillä {1} päivä ja 100 vuotta ({2} päivää).</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Ystävällinen nimi</value>
+  </data>
   <data name="Key Name" xml:space="preserve">
     <value>Avaimen nimi</value>
+  </data>
+  <data name="The {0} cannot exceed {1} characters." xml:space="preserve">
+    <value>Kentän {0} pituus ei voi ylittää {1} merkkiä.</value>
+  </data>
+  <data name="The {0} is required." xml:space="preserve">
+    <value>Kenttä {0} on pakollinen.</value>
   </data>
 
 </root>

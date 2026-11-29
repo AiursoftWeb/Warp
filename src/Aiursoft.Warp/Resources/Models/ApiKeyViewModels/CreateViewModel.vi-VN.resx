@@ -21,8 +21,20 @@
       <data name="Expiration" xml:space="preserve">
     <value>Thời hạn</value>
   </data>
+  <data name="Expiration must be between {1} day and 100 years ({2} days)." xml:space="preserve">
+    <value>Thời hạn hết hạn phải nằm trong khoảng từ {1} ngày đến 100 năm ({2} ngày).</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Tên thân thiện</value>
+  </data>
   <data name="Key Name" xml:space="preserve">
     <value>Tên Khóa</value>
+  </data>
+  <data name="The {0} cannot exceed {1} characters." xml:space="preserve">
+    <value>{0} không được vượt quá {1} ký tự.</value>
+  </data>
+  <data name="The {0} is required." xml:space="preserve">
+    <value>{0} là bắt buộc.</value>
   </data>
 
 </root>

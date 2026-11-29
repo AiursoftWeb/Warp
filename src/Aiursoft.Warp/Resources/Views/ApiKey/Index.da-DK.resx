@@ -21,14 +21,53 @@
       <data name="API Key" xml:space="preserve">
     <value>API-nøgle</value>
   </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>API-nøgler</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API-nøgle ophævet.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>API-nøgle opdateret.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API-nøgle-paginering</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Handlinger</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Aktive nøgler</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Alle</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>Er du sikker på, at du vil slette denne API-nøgle?</value>
   </data>
+  <data name="Automate short links with personal API keys" xml:space="preserve">
+    <value>Automatiser korte links med personlige API-nøgler</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Ryd filtre</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Luk</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Kolonne-sortering</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Opret ny nøgle</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Opret din første nøgle</value>
+  </data>
+  <data name="Create a personal API key to authenticate scripts, bots, or services against /api/links using the X-API-Key header." xml:space="preserve">
+    <value>Opret en personlig API-nøgle til at godkende scripts, bots eller tjenester mod /api/links ved hjælp af X-API-Key-headeren.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Oprettet</value>
@@ -36,11 +75,38 @@
   <data name="Delete" xml:space="preserve">
     <value>Slet</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Rediger</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Udløbet</value>
+  </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>Udløbne nøgler</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Udløber</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Udløber snart</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Udløber først</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtrér efter status</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Sidst brugt</value>
+  </data>
+  <data name="Manage personal Warp API keys to create, inspect, update, and delete short links via X-API-Key." xml:space="preserve">
+    <value>Administrer personlige Warp API-nøgler til at oprette, inspicere, opdatere og slette korte links via X-API-Key.</value>
+  </data>
   <data name="Manage your API keys" xml:space="preserve">
     <value>Administrer dine API-nøgler</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Flest opkald</value>
   </data>
   <data name="My API Keys" xml:space="preserve">
     <value>Mine API-nøgler</value>
@@ -48,11 +114,53 @@
   <data name="Name" xml:space="preserve">
     <value>Navn</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Navn / Nøgle</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>Aldrig</value>
   </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Nyeste først</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Næste</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Ingen API-nøgler matcher dit aktuelle filter.</value>
+  </data>
+  <data name="Personal API keys grant access only to short links owned by your account. To rotate a key without downtime, create a replacement, update your client, and then delete the old key." xml:space="preserve">
+    <value>Personlige API-nøgler giver kun adgang til korte links, der ejes af din konto. For at rotere en nøgle uden nedetid, opret en erstatning, opdater din klient og slet derefter den gamle nøgle.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Forrige</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Senest brugt</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Søg API-nøgler</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Søg på navn eller prefix...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sortér API-nøgler</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Udløber</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Samlede opkald</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Brug</value>
+  </data>
   <data name="You don&apos;t have any API keys yet." xml:space="preserve">
     <value>Du har ikke nogen API-nøgler endnu.</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>Dine API-nøgler</value>
   </data>
 
 </root>

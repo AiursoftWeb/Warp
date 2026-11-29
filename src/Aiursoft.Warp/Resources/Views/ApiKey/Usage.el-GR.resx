@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>Δημιουργήθηκε κλειδί API!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Ενεργό</value>
+  </data>
+  <data name="Authenticate requests to /api/links by passing this key in the X-API-Key HTTP header." xml:space="preserve">
+    <value>Πραγματοποιήστε ελέγχους ταυτότητας για αιτήματα στο /api/links μεταδίδοντας αυτόν τον κλειδί στο HTTP κεφαλίδα X-API-Key.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Επιστροφή στις κλειδιά API</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>Αντιγράφηκε στο πρόχειρο.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Αντιγραφή</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>Η αντιγραφή απέτυχε. Παρακαλώ αντιγράψτε χειροκίνητα.</value>
+  </data>
+  <data name="Create a Short Link (curl)" xml:space="preserve">
+    <value>Δημιουργία σύντομου συνδέσμου (curl)</value>
+  </data>
+  <data name="Create a new short link owned by your account using POST /api/links." xml:space="preserve">
+    <value>Δημιουργήστε ένα νέο σύντομο σύνδεσμο που ανήκει στον λογαριασμό σας χρησιμοποιώντας POST /api/links.</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Επεξεργασία</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Ληγμένο</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Λήξη</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Λήγει Σύντομα</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Πρόθεσμο κλειδιού</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Τελευταία Χρήση</value>
+  </data>
+  <data name="List Your Links (curl)" xml:space="preserve">
+    <value>Λίστα των συνδέσμων σας (curl)</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Ποτέ</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Παρακαλώ αντιγράψτε τον νέο σας κλειδί API τώρα. Δεν θα μπορείτε να τον δείτε ξανά!</value>
+  </data>
+  <data name="Retrieve all short links created under your account with GET /api/links." xml:space="preserve">
+    <value>Ανακτήστε όλα τα σύντομα συνδέσμους που δημιουργήθηκαν στο πλαίσιο του λογαριασμού σας με GET /api/links.</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>Επιλέξτε και αντιγράψτε τον κωδικό χειροκίνητα.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Εμφάνιση μία φορά</value>
+  </data>
+  <data name="Store this secret in your password manager or CI/CD masked variables. Never embed keys in URLs, source control, or logs." xml:space="preserve">
+    <value>Αποθηκεύστε αυτό το απόρρητο στον διαχειριστή κωδικών πρόσβασης ή σε μεταβλητές CI/CD με μάσκα. Μην ενσωματώνετε ποτέ κλειδιά σε διευθύνσεις URL, σε έλεγχο έκδοσης ή σε αρχεία καταγραφής.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Συνολικές Κλήσεις</value>
+  </data>
+  <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
+    <value>Ενημέρωση &amp; Διαγραφή Συνδέσμων (Shell)</value>
+  </data>
+  <data name="Use environment variables to update or remove individual short links via PATCH and DELETE." xml:space="preserve">
+    <value>Χρησιμοποιήστε μεταβλητές περιβάλλοντος για να ενημερώσετε ή να αφαιρέσετε μεμονωμένες σύντομες συνδέσεις μέσω PATCH και DELETE.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Ο νέος σας κλειδί API</value>
+  </data>
+
+</root>

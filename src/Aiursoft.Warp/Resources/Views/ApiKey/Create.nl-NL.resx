@@ -18,8 +18,32 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to List" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>1 dag</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1 maand</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1 Week</value>
+  </data>
+  <data name="1 Year" xml:space="preserve">
+    <value>1 jaar</value>
+  </data>
+  <data name="10 Years" xml:space="preserve">
+    <value>10 jaar</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 jaar</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Een naam om u te helpen te identificeren waar deze sleutel wordt gebruikt.</value>
+  </data>
+  <data name="Back to List" xml:space="preserve">
     <value>Terug naar lijst</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuleren</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>Aanmaken</value>
@@ -27,11 +51,35 @@
   <data name="Create API Key" xml:space="preserve">
     <value>API-sleutel aanmaken</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>Nieuwe API-sleutel maken</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>Vervaldatum</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Vriendelijke naam</value>
+  </data>
+  <data name="Generate Key" xml:space="preserve">
+    <value>Sleutel genereren</value>
+  </data>
+  <data name="Generate a personal credential to manage your Warp short links over the HTTP API." xml:space="preserve">
+    <value>Genereer een persoonlijk credential om je Warp-korte links via de HTTP API te beheren.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Sleutels verlopen automatisch (maximaal 100 jaar). U kunt de vervaldatum later aanpassen zonder de sleutel te roteren.</value>
+  </data>
   <data name="Leave empty for no expiration." xml:space="preserve">
     <value>Laat leeg voor geen vervaldatum.</value>
   </data>
   <data name="New API Key Details" xml:space="preserve">
     <value>Nieuwe API-sleutelgegevens</value>
+  </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>Details nieuwe sleutel</value>
+  </data>
+  <data name="e.g. Marketing Automation, Docs Bot" xml:space="preserve">
+    <value>bijv. Marketing Automation, Docs Bot</value>
   </data>
   <data name="e.g. My App" xml:space="preserve">
     <value>bijv. Mijn App</value>

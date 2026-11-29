@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Active" xml:space="preserve">
+    <value>활성</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="Confirm Revocation" xml:space="preserve">
+    <value>철회 확인</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>만료됨</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>만료일</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>키 접두사</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>마지막 사용</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>이름</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>무기한</value>
+  </data>
+  <data name="Permanently Revoke Key" xml:space="preserve">
+    <value>키 영구 폐기</value>
+  </data>
+  <data name="Permanently delete this personal API key. Any client using it will immediately receive 401 Unauthorized." xml:space="preserve">
+    <value>이 개인 API 키를 영구적으로 삭제합니다. 이 키를 사용하는 모든 클라이언트는 즉시 401 Unauthorized를 수신합니다.</value>
+  </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>API 키 폐기</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="This action cannot be undone. To rotate without downtime, create a replacement key first." xml:space="preserve">
+    <value>이 작업은 되돌릴 수 없습니다. 중단 없이 교체하려면 먼저 대체 키를 생성하세요.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>총 호출 수</value>
+  </data>
+
+</root>

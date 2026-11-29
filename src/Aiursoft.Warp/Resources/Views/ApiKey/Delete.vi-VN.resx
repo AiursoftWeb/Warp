@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Active" xml:space="preserve">
+    <value>Đang hoạt động</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="Confirm Revocation" xml:space="preserve">
+    <value>Xác nhận thu hồi</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Đã hết hạn</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Hết hạn</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Tiền tố khóa</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Lần sử dụng cuối</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Không bao giờ</value>
+  </data>
+  <data name="Permanently Revoke Key" xml:space="preserve">
+    <value>Thu hồi khóa vĩnh viễn</value>
+  </data>
+  <data name="Permanently delete this personal API key. Any client using it will immediately receive 401 Unauthorized." xml:space="preserve">
+    <value>Xóa vĩnh viễn khóa API cá nhân này. Bất kỳ client nào đang sử dụng nó sẽ ngay lập tức nhận được 401 Unauthorized.</value>
+  </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>Thu hồi khóa API</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="This action cannot be undone. To rotate without downtime, create a replacement key first." xml:space="preserve">
+    <value>Hành động này không thể hoàn tác. Để xoay vòng mà không gây gián đoạn, hãy tạo một khóa thay thế trước.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Tổng số cuộc gọi</value>
+  </data>
+
+</root>

@@ -18,8 +18,32 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to List" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>1 Tag</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1 Monat</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1 Woche</value>
+  </data>
+  <data name="1 Year" xml:space="preserve">
+    <value>1 Jahr</value>
+  </data>
+  <data name="10 Years" xml:space="preserve">
+    <value>10 Jahre</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 Jahre</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Ein Name, der Ihnen hilft zu identifizieren, wo dieser Schlüssel verwendet wird.</value>
+  </data>
+  <data name="Back to List" xml:space="preserve">
     <value>Zurück zur Liste</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Abbrechen</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>Erstellen</value>
@@ -27,11 +51,35 @@
   <data name="Create API Key" xml:space="preserve">
     <value>API-Schlüssel erstellen</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>Neuen API-Schlüssel erstellen</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>Ablaufdatum</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Anzeigename</value>
+  </data>
+  <data name="Generate Key" xml:space="preserve">
+    <value>Schlüssel generieren</value>
+  </data>
+  <data name="Generate a personal credential to manage your Warp short links over the HTTP API." xml:space="preserve">
+    <value>Erstellen Sie eine persönliche Zugangsdaten, um Ihre Warp-Shortlinks über die HTTP-API zu verwalten.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Schlüssel laufen automatisch ab (maximal 100 Jahre). Sie können die Ablaufzeit später anpassen, ohne den Schlüssel zu rotieren.</value>
+  </data>
   <data name="Leave empty for no expiration." xml:space="preserve">
     <value>Leer lassen für kein Ablaufdatum.</value>
   </data>
   <data name="New API Key Details" xml:space="preserve">
     <value>Details zum neuen API-Schlüssel</value>
+  </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>Details des neuen Schlüssels</value>
+  </data>
+  <data name="e.g. Marketing Automation, Docs Bot" xml:space="preserve">
+    <value>z. B. Marketing-Automatisierung, Dokumenten-Bot</value>
   </data>
   <data name="e.g. My App" xml:space="preserve">
     <value>z. B. Meine App</value>

@@ -21,14 +21,53 @@
       <data name="API Key" xml:space="preserve">
     <value>API 金鑰</value>
   </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>API 金鑰</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API 金鑰已撤銷。</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>API 金鑰已更新。</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API 金鑰分頁</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>操作</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>啟用中</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>有效金鑰</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>全部</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>您確定要刪除此 API 金鑰嗎？</value>
   </data>
+  <data name="Automate short links with personal API keys" xml:space="preserve">
+    <value>使用個人 API 金鑰自動化短連結</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>清除篩選器</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>關閉</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>欄位排序</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>建立新金鑰</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>建立您的第一個金鑰</value>
+  </data>
+  <data name="Create a personal API key to authenticate scripts, bots, or services against /api/links using the X-API-Key header." xml:space="preserve">
+    <value>建立個人 API 金鑰，以透過 X-API-Key 標頭對 /api/links 驗證腳本、機器人或服務。</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>建立時間</value>
@@ -36,11 +75,38 @@
   <data name="Delete" xml:space="preserve">
     <value>刪除</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>編輯</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>已過期</value>
+  </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>已過期的金鑰</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>到期時間</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>即將到期</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>最快到期</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>依狀態篩選</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>最後使用</value>
+  </data>
+  <data name="Manage personal Warp API keys to create, inspect, update, and delete short links via X-API-Key." xml:space="preserve">
+    <value>管理個人 Warp API 金鑰，透過 X-API-Key 建立、檢視、更新及刪除簡短連結。</value>
+  </data>
   <data name="Manage your API keys" xml:space="preserve">
     <value>管理您的 API 金鑰</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>呼叫次數最多</value>
   </data>
   <data name="My API Keys" xml:space="preserve">
     <value>我的 API 金鑰</value>
@@ -48,11 +114,53 @@
   <data name="Name" xml:space="preserve">
     <value>名稱</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>名稱 / 金鑰</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>永不</value>
   </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>最新優先</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>下一頁</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>沒有任何 API 金鑰符合目前的篩選條件。</value>
+  </data>
+  <data name="Personal API keys grant access only to short links owned by your account. To rotate a key without downtime, create a replacement, update your client, and then delete the old key." xml:space="preserve">
+    <value>個人 API 金鑰僅能存取您帳戶擁有的縮網址。若要無中斷地輪換金鑰，請先建立替代金鑰，更新您的用戶端，然後刪除舊金鑰。</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>上一頁</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>最近使用</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>搜尋 API 金鑰</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>搜尋名稱或前綴...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>排序 API 金鑰</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>狀態 / 過期</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>總呼叫次數</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>使用量</value>
+  </data>
   <data name="You don&apos;t have any API keys yet." xml:space="preserve">
     <value>您目前沒有任何 API 金鑰。</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>您的 API 金鑰</value>
   </data>
 
 </root>

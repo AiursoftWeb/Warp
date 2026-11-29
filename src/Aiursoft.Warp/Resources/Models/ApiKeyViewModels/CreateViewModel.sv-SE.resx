@@ -21,8 +21,20 @@
       <data name="Expiration" xml:space="preserve">
     <value>Utgångsdatum</value>
   </data>
+  <data name="Expiration must be between {1} day and 100 years ({2} days)." xml:space="preserve">
+    <value>Utgångsdatumet måste vara mellan {1} dag och 100 år ({2} dagar).</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Vänligt namn</value>
+  </data>
   <data name="Key Name" xml:space="preserve">
     <value>Nyckelnamn</value>
+  </data>
+  <data name="The {0} cannot exceed {1} characters." xml:space="preserve">
+    <value>{0} får inte överstiga {1} tecken.</value>
+  </data>
+  <data name="The {0} is required." xml:space="preserve">
+    <value>{0} är obligatoriskt.</value>
   </data>
 
 </root>

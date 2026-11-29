@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>Cheia API a fost creată!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Activ</value>
+  </data>
+  <data name="Authenticate requests to /api/links by passing this key in the X-API-Key HTTP header." xml:space="preserve">
+    <value>Autentificați cererile către /api/links trecând această cheie în antetul HTTP X-API-Key.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Înapoi la chei API</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>Copiat în clipboard.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copiază</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>Copierea a eșuat. Vă rugăm să copiați manual.</value>
+  </data>
+  <data name="Create a Short Link (curl)" xml:space="preserve">
+    <value>Creați un link scurt (curl)</value>
+  </data>
+  <data name="Create a new short link owned by your account using POST /api/links." xml:space="preserve">
+    <value>Creați un link scurt nou deținut de contul dvs. folosind POST /api/links.</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Editare</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Expirat</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Expiră</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Expire curând</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefixul cheii</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Ultima utilizare</value>
+  </data>
+  <data name="List Your Links (curl)" xml:space="preserve">
+    <value>Listați legăturile dvs. (curl)</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Niciodată</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Vă rugăm să copiați noua cheie API acum. Nu o veți mai putea vedea!</value>
+  </data>
+  <data name="Retrieve all short links created under your account with GET /api/links." xml:space="preserve">
+    <value>Obțineți toate linkurile scurte create sub contul dvs. cu GET /api/links.</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>Selectați și copiați cheia manual.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Afișat o singură dată</value>
+  </data>
+  <data name="Store this secret in your password manager or CI/CD masked variables. Never embed keys in URLs, source control, or logs." xml:space="preserve">
+    <value>Stocați această secretă în managerul de parole sau în variabilele mascate CI/CD. Nu încorporați niciodată chei în URL-uri, controlul surselor sau jurnale.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total apeluri</value>
+  </data>
+  <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
+    <value>Actualizare și ștergere legături (Shell)</value>
+  </data>
+  <data name="Use environment variables to update or remove individual short links via PATCH and DELETE." xml:space="preserve">
+    <value>Folosiți variabile de mediu pentru a actualiza sau elimina link-uri scurte individuale prin PATCH și DELETE.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Cheia dvs. API nouă</value>
+  </data>
+
+</root>

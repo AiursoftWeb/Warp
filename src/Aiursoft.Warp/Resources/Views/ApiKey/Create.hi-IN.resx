@@ -18,8 +18,32 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to List" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>1 दिन</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1 महीना</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1 सप्ताह</value>
+  </data>
+  <data name="1 Year" xml:space="preserve">
+    <value>1 वर्ष</value>
+  </data>
+  <data name="10 Years" xml:space="preserve">
+    <value>10 वर्ष</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 वर्ष</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>यह नाम आपको यह पहचानने में मदद करता है कि यह कुंजी कहाँ उपयोग की जा रही है।</value>
+  </data>
+  <data name="Back to List" xml:space="preserve">
     <value>सूची पर वापस जाएं</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>रद्द करें</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>बनाएं</value>
@@ -27,11 +51,35 @@
   <data name="Create API Key" xml:space="preserve">
     <value>API कुंजी बनाएं</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>नया API कुंजी बनाएं</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>समाप्ति</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>अनुकूल नाम</value>
+  </data>
+  <data name="Generate Key" xml:space="preserve">
+    <value>की जनरेट करें</value>
+  </data>
+  <data name="Generate a personal credential to manage your Warp short links over the HTTP API." xml:space="preserve">
+    <value>HTTP API के माध्यम से अपने Warp शॉर्ट लिंक प्रबंधित करने के लिए एक व्यक्तिगत प्रमाणपत्र बनाएं।</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>की स्वतः समाप्त हो जाती हैं (अधिकतम 100 वर्ष)। आप बाद में बिना की को रोटेट किए समाप्ति समय को समायोजित कर सकते हैं।</value>
+  </data>
   <data name="Leave empty for no expiration." xml:space="preserve">
     <value>समाप्ति न होने के लिए खाली छोड़ दें।</value>
   </data>
   <data name="New API Key Details" xml:space="preserve">
     <value>नया API कुंजी विवरण</value>
+  </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>नया कुंजी विवरण</value>
+  </data>
+  <data name="e.g. Marketing Automation, Docs Bot" xml:space="preserve">
+    <value>उदा. मार्केटिंग ऑटोमेशन, डॉक्स बॉट</value>
   </data>
   <data name="e.g. My App" xml:space="preserve">
     <value>उदाहरण के लिए, मेरा ऐप</value>

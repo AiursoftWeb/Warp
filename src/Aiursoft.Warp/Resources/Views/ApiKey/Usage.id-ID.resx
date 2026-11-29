@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>Kunci API Dibuat!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Authenticate requests to /api/links by passing this key in the X-API-Key HTTP header." xml:space="preserve">
+    <value>Autentikasi permintaan ke /api/links dengan meneruskan kunci ini dalam header HTTP X-API-Key.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Kembali ke API Keys</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>Disalin ke papan klip.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Salin</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>Salinan gagal. Silakan salin secara manual.</value>
+  </data>
+  <data name="Create a Short Link (curl)" xml:space="preserve">
+    <value>Buat Tautan Pendek (curl)</value>
+  </data>
+  <data name="Create a new short link owned by your account using POST /api/links." xml:space="preserve">
+    <value>Buat tautan pendek baru yang dimiliki oleh akun Anda menggunakan POST /api/links.</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Kedaluwarsa</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Berlaku Hingga</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Segera Kedaluwarsa</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Awalan Kunci</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Terakhir Dipakai</value>
+  </data>
+  <data name="List Your Links (curl)" xml:space="preserve">
+    <value>Daftar Tautan Anda (curl)</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Tidak Pernah</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Silakan salin kunci API baru Anda sekarang. Anda tidak akan dapat melihatnya lagi!</value>
+  </data>
+  <data name="Retrieve all short links created under your account with GET /api/links." xml:space="preserve">
+    <value>Ambil semua tautan pendek yang dibuat di bawah akun Anda dengan GET /api/links.</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>Pilih dan salin kuncinya secara manual.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Ditampilkan Sekali</value>
+  </data>
+  <data name="Store this secret in your password manager or CI/CD masked variables. Never embed keys in URLs, source control, or logs." xml:space="preserve">
+    <value>Simpan rahasia ini di pengelola kata sandi Anda atau variabel tersembunyi CI/CD. Jangan pernah menyematkan kunci di URL, kontrol sumber, atau log.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total Panggilan</value>
+  </data>
+  <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
+    <value>Perbarui &amp; Hapus Tautan (Shell)</value>
+  </data>
+  <data name="Use environment variables to update or remove individual short links via PATCH and DELETE." xml:space="preserve">
+    <value>Gunakan variabel lingkungan untuk memperbarui atau menghapus tautan pendek individual melalui PATCH dan DELETE.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Kunci API Baru Anda</value>
+  </data>
+
+</root>

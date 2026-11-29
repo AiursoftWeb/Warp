@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>¡Clave API creada!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Activa</value>
+  </data>
+  <data name="Authenticate requests to /api/links by passing this key in the X-API-Key HTTP header." xml:space="preserve">
+    <value>Autentique las solicitudes a /api/links pasando esta clave en la cabecera HTTP X-API-Key.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Volver a API Keys</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>Copiado al portapapeles.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>Error al copiar. Copie manualmente.</value>
+  </data>
+  <data name="Create a Short Link (curl)" xml:space="preserve">
+    <value>Crear un enlace corto (curl)</value>
+  </data>
+  <data name="Create a new short link owned by your account using POST /api/links." xml:space="preserve">
+    <value>Cree un nuevo enlace corto propiedad de su cuenta usando POST /api/links.</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Editar</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Caducado</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Caduca</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Caduca pronto</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefijo de la clave</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Último uso</value>
+  </data>
+  <data name="List Your Links (curl)" xml:space="preserve">
+    <value>Lista de tus enlaces (curl)</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nunca</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Copia ahora tu nueva clave API. ¡No podrás verla de nuevo!</value>
+  </data>
+  <data name="Retrieve all short links created under your account with GET /api/links." xml:space="preserve">
+    <value>Recupere todos los enlaces cortos creados bajo su cuenta con GET /api/links.</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>Selecciona y copia la clave manualmente.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Mostrado una vez</value>
+  </data>
+  <data name="Store this secret in your password manager or CI/CD masked variables. Never embed keys in URLs, source control, or logs." xml:space="preserve">
+    <value>Guarde este secreto en su gestor de contraseñas o en variables enmascaradas de CI/CD. Nunca incruste claves en URL, control de versiones ni registros.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Llamadas totales</value>
+  </data>
+  <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
+    <value>Actualizar y eliminar enlaces (Shell)</value>
+  </data>
+  <data name="Use environment variables to update or remove individual short links via PATCH and DELETE." xml:space="preserve">
+    <value>Use variables de entorno para actualizar o eliminar enlaces cortos individuales mediante PATCH y DELETE.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Tu nueva clave de API</value>
+  </data>
+
+</root>

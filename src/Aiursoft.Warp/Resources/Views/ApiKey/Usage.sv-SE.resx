@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>API-nyckel skapad!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Authenticate requests to /api/links by passing this key in the X-API-Key HTTP header." xml:space="preserve">
+    <value>Autentisera begäranden till /api/links genom att skicka denna nyckel i HTTP-rubriken X-API-Key.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Tillbaka till API-nycklar</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>Kopierat till urklipp.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopiera</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>Kopieringen misslyckades. Kopiera manuellt.</value>
+  </data>
+  <data name="Create a Short Link (curl)" xml:space="preserve">
+    <value>Skapa en kortlänk (curl)</value>
+  </data>
+  <data name="Create a new short link owned by your account using POST /api/links." xml:space="preserve">
+    <value>Skapa en ny kort länk ägd av ditt konto med POST /api/links.</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Redigera</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Utgången</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Går ut</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Går ut snart</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Nyckelprefix</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Senast använd</value>
+  </data>
+  <data name="List Your Links (curl)" xml:space="preserve">
+    <value>Lista dina länkar (curl)</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Aldrig</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Kopiera din nya API-nyckel nu. Du kommer inte att kunna se den igen!</value>
+  </data>
+  <data name="Retrieve all short links created under your account with GET /api/links." xml:space="preserve">
+    <value>Hämta alla korta länkar som skapats under ditt konto med GET /api/links.</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>Markera och kopiera nyckeln manuellt.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Visas en gång</value>
+  </data>
+  <data name="Store this secret in your password manager or CI/CD masked variables. Never embed keys in URLs, source control, or logs." xml:space="preserve">
+    <value>Spara detta hemligt i din lösenordsförvaltare eller maskerade variabler i CI/CD. Bädda aldrig in nycklar i URL:er, källkodsstyrning eller loggar.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Totalt antal anrop</value>
+  </data>
+  <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
+    <value>Uppdatera och ta bort länkar (Shell)</value>
+  </data>
+  <data name="Use environment variables to update or remove individual short links via PATCH and DELETE." xml:space="preserve">
+    <value>Använd miljövariabler för att uppdatera eller ta bort enskilda korta länkar via PATCH och DELETE.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Din nya API-nyckel</value>
+  </data>
+
+</root>
