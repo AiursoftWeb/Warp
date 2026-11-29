@@ -2,6 +2,7 @@ using Aiursoft.Warp.Configuration;
 using Aiursoft.Warp.Entities;
 using Aiursoft.Warp.Models.ApiModels;
 using Aiursoft.Warp.Services;
+using EFCoreSecondLevelCacheInterceptor;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
@@ -30,6 +31,7 @@ public class ApiController(
         }
 
         var apiKey = await dbContext.WarpApiKeys
+            .NotCacheable()
             .Include(k => k.User)
             .FirstOrDefaultAsync(k => k.ApiKey == apiKeyStr);
 
@@ -38,12 +40,31 @@ public class ApiController(
             return (null, false);
         }
 
-        if (apiKey.ExpireAt.HasValue && apiKey.ExpireAt < DateTime.UtcNow)
+        var now = DateTime.UtcNow;
+        if (apiKey.ExpireAt.HasValue && apiKey.ExpireAt.Value <= now)
         {
             return (null, false);
         }
 
+        await RecordApiKeyUsageAsync(apiKey, now);
         return (apiKey.User, false);
+    }
+
+    private async Task RecordApiKeyUsageAsync(WarpApiKey apiKey, DateTime now)
+    {
+        if (dbContext.Database.IsRelational())
+        {
+            await dbContext.WarpApiKeys
+                .Where(k => k.Id == apiKey.Id)
+                .ExecuteUpdateAsync(setters => setters
+                    .SetProperty(k => k.LastUsedAt, now)
+                    .SetProperty(k => k.TotalUses, k => k.TotalUses + 1));
+            return;
+        }
+
+        apiKey.LastUsedAt = now;
+        apiKey.TotalUses += 1;
+        await dbContext.SaveChangesAsync();
     }
 
     [HttpGet("links")]
@@ -57,7 +78,7 @@ public class ApiController(
         {
             query = query.Where(l => l.UserId == user!.Id);
         }
-        
+
         var links = await query
             .OrderByDescending(l => l.CreationTime)
             .ToListAsync();

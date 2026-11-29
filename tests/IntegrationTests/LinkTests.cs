@@ -34,11 +34,27 @@ public class LinkTests : FunctionalTestBase
         token = await GetAntiCsrfToken("/ApiKey/Create");
         response = await Http.PostAsync("/ApiKey/Create", new FormUrlEncodedContent(new Dictionary<string, string>
         {
-            { "Name", "UTC expiry" }, { "ExpireAt", input }, { "__RequestVerificationToken", token }
+            { "Name", "UTC expiry" }, { "ExpirationDays", "30" }, { "__RequestVerificationToken", token }
         }));
         Assert.AreEqual(HttpStatusCode.Found, response.StatusCode);
         var key = await db.WarpApiKeys.SingleAsync(k => k.Name == "UTC expiry");
-        Assert.AreEqual(expected, key.ExpireAt);
+        var keyEditHtml = await Http.GetStringAsync($"/ApiKey/Edit/{key.Id}");
+        Assert.Contains("data-utc-input", keyEditHtml);
+        Assert.Contains("utc-input.js", keyEditHtml);
+
+        token = await GetAntiCsrfToken($"/ApiKey/Edit/{key.Id}");
+        response = await Http.PostAsync($"/ApiKey/Edit/{key.Id}", new FormUrlEncodedContent(new Dictionary<string, string>
+        {
+            { "Id", key.Id.ToString() },
+            { "Name", "UTC expiry" },
+            { "ExpirationTime", input },
+            { "__RequestVerificationToken", token }
+        }));
+        Assert.AreEqual(HttpStatusCode.Found, response.StatusCode);
+        using var verifyScope = Server!.Services.CreateScope();
+        var verifyDb = verifyScope.ServiceProvider.GetRequiredService<WarpDbContext>();
+        var updatedKey = await verifyDb.WarpApiKeys.SingleAsync(k => k.Id == key.Id);
+        Assert.AreEqual(expected, updatedKey.ExpireAt);
     }
 
 

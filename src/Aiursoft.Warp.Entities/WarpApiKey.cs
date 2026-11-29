@@ -19,6 +19,10 @@ public class WarpApiKey
 
     public DateTime CreationTime { get; init; } = DateTime.UtcNow;
 
+    public DateTime? LastUsedAt { get; set; }
+
+    public long TotalUses { get; set; }
+
     [StringLength(64)]
     public required string UserId { get; set; }
 

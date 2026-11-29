@@ -1,0 +1,203 @@
+@using Aiursoft.WebTools
+@model Aiursoft.Warp.Models.ApiKeyViewModels.UsageViewModel
+@{
+    var now = DateTime.UtcNow;
+    var isExpired = Model.Key.ExpireAt.HasValue && Model.Key.ExpireAt.Value <= now;
+    var isExpiringSoon = !isExpired && Model.Key.ExpireAt.HasValue && Model.Key.ExpireAt.Value <= now.AddDays(14);
+    var displayName = string.IsNullOrWhiteSpace(Model.Key.Name) ? Localizer["Unnamed"].Value : Model.Key.Name;
+    var displayPrefix = Model.Key.ApiKey.Length > 12 ? Model.Key.ApiKey[..12] : Model.Key.ApiKey;
+    var secretPlaceholder = Model.RawKey ?? $"{displayPrefix}...<YOUR_API_KEY>";
+    var createLinkSnippet = $"curl -fsS -X POST \"{Model.BaseUrl}/api/links\" \\\n  -H \"X-API-Key: {secretPlaceholder}\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{{\"Title\":\"Docs\",\"TargetUrl\":\"https://example.com\",\"CustomCode\":\"my-docs\"}}'";
+    var listLinksSnippet = $"curl -fsS \"{Model.BaseUrl}/api/links\" \\\n  -H \"X-API-Key: {secretPlaceholder}\"";
+    var manageLinkSnippet = $"export WARP_API_URL=\"{Model.BaseUrl}/api/links\"\nexport WARP_API_KEY=\"{secretPlaceholder}\"\n\n# Update a link\ncurl -fsS -X PATCH \"$WARP_API_URL/<LINK_ID>\" \\\n  -H \"X-API-Key: $WARP_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{{\"Title\":\"Updated Title\"}}'\n\n# Delete a link\ncurl -fsS -X DELETE \"$WARP_API_URL/<LINK_ID>\" \\\n  -H \"X-API-Key: $WARP_API_KEY\"";
+}
+
+<div class="container-fluid p-0">
+    <div class="row mb-3 align-items-center g-2">
+        <div class="col">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                <h1 class="h3 mb-0 text-break">@displayName</h1>
+                @if (isExpired)
+                {
+                    <span class="badge bg-danger">@Localizer["Expired"]</span>
+                }
+                else if (isExpiringSoon)
+                {
+                    <span class="badge bg-warning text-dark">@Localizer["Expiring Soon"]</span>
+                }
+                else
+                {
+                    <span class="badge bg-success">@Localizer["Active"]</span>
+                }
+            </div>
+            <p class="text-muted mb-0">
+                @Localizer["Authenticate requests to /api/links by passing this key in the X-API-Key HTTP header."]
+            </p>
+        </div>
+        <div class="col-auto d-flex flex-wrap gap-2">
+            <a asp-action="Edit" asp-route-id="@Model.Key.Id" class="btn btn-outline-secondary">
+                <i class="align-middle me-1" data-lucide="edit" aria-hidden="true"></i>
+                @Localizer["Edit"]
+            </a>
+            <a asp-action="Index" class="btn btn-outline-secondary">
+                <i class="align-middle me-1" data-lucide="arrow-left" aria-hidden="true"></i>
+                @Localizer["Back to API Keys"]
+            </a>
+        </div>
+    </div>
+
+    @if (Model.RawKey != null)
+    {
+        <div class="alert alert-success" role="status">
+            <div class="alert-icon">
+                <i data-lucide="check-circle" aria-hidden="true"></i>
+            </div>
+            <div class="alert-message">
+                <strong>@Localizer["API Key Created!"]</strong>
+                @Localizer["Please copy your new API key now. You won't be able to see it again!"]
+            </div>
+        </div>
+
+        <div class="card border-success mb-3">
+            <div class="card-header d-flex align-items-center justify-content-between gap-2">
+                <h5 class="card-title mb-0">@Localizer["Your New API Key"]</h5>
+                <span class="badge bg-success">@Localizer["Shown Once"]</span>
+            </div>
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center gap-2">
+                    <span class="small text-muted">@Localizer["Store this secret in your password manager or CI/CD masked variables. Never embed keys in URLs, source control, or logs."]</span>
+                    <button type="button" class="btn btn-sm btn-success flex-shrink-0" id="copy-new-api-key">
+                        <i class="align-middle me-1" data-lucide="copy" aria-hidden="true"></i>
+                        @Localizer["Copy"]
+                    </button>
+                </div>
+                <pre class="bg-body-tertiary text-body border rounded p-3 mt-2 mb-0"><code id="new-api-key" tabindex="-1">@Model.RawKey</code></pre>
+                <p id="new-api-key-copy-status" class="small text-muted mb-0 mt-1" role="status"></p>
+            </div>
+        </div>
+    }
+
+    <div class="card mb-3">
+        <div class="card-body">
+            <div class="row g-3 small">
+                <div class="col-6 col-md-3">
+                    <div class="text-muted mb-1">@Localizer["Key Prefix"]</div>
+                    <code>@(displayPrefix)&#8230;</code>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="text-muted mb-1">@Localizer["Expires"]</div>
+                    @if (Model.Key.ExpireAt.HasValue)
+                    {
+                        <label class="mb-0" data-utc-time="@Model.Key.ExpireAt.Value.ToHtmlDateTime()"></label>
+                    }
+                    else
+                    {
+                        <span class="text-muted">@Localizer["Never"]</span>
+                    }
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="text-muted mb-1">@Localizer["Last Used"]</div>
+                    @if (Model.Key.LastUsedAt.HasValue)
+                    {
+                        <label class="mb-0" data-utc-time="@Model.Key.LastUsedAt.Value.ToHtmlDateTime()"></label>
+                    }
+                    else
+                    {
+                        <span class="text-muted">@Localizer["Never"]</span>
+                    }
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="text-muted mb-1">@Localizer["Total Calls"]</div>
+                    <span class="fw-semibold">@Model.Key.TotalUses.ToString("N0")</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-3">
+        <div class="col-lg-6">
+            <div class="card h-100 mb-0">
+                <div class="card-header d-flex align-items-center justify-content-between gap-2">
+                    <h5 class="card-title mb-0">@Localizer["Create a Short Link (curl)"]</h5>
+                    <button type="button" class="btn btn-sm btn-outline-secondary"
+                            data-copy-target="#warp-create-snippet"
+                            data-copy-status="#warp-create-copy-status">
+                        <i class="align-middle me-1" data-lucide="copy" aria-hidden="true"></i>
+                        @Localizer["Copy"]
+                    </button>
+                </div>
+                <div class="card-body">
+                    <p class="small text-muted">@Localizer["Create a new short link owned by your account using POST /api/links."]</p>
+                    <pre class="bg-body-tertiary text-body border rounded p-3 mb-0"><code id="warp-create-snippet">@createLinkSnippet</code></pre>
+                    <p id="warp-create-copy-status" class="small text-muted mb-0 mt-1" role="status"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card h-100 mb-0">
+                <div class="card-header d-flex align-items-center justify-content-between gap-2">
+                    <h5 class="card-title mb-0">@Localizer["List Your Links (curl)"]</h5>
+                    <button type="button" class="btn btn-sm btn-outline-secondary"
+                            data-copy-target="#warp-list-snippet"
+                            data-copy-status="#warp-list-copy-status">
+                        <i class="align-middle me-1" data-lucide="copy" aria-hidden="true"></i>
+                        @Localizer["Copy"]
+                    </button>
+                </div>
+                <div class="card-body">
+                    <p class="small text-muted">@Localizer["Retrieve all short links created under your account with GET /api/links."]</p>
+                    <pre class="bg-body-tertiary text-body border rounded p-3 mb-0"><code id="warp-list-snippet">@listLinksSnippet</code></pre>
+                    <p id="warp-list-copy-status" class="small text-muted mb-0 mt-1" role="status"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12">
+            <div class="card mb-0">
+                <div class="card-header d-flex align-items-center justify-content-between gap-2">
+                    <h5 class="card-title mb-0">@Localizer["Update & Delete Links (Shell)"]</h5>
+                    <button type="button" class="btn btn-sm btn-outline-secondary"
+                            data-copy-target="#warp-manage-snippet"
+                            data-copy-status="#warp-manage-copy-status">
+                        <i class="align-middle me-1" data-lucide="copy" aria-hidden="true"></i>
+                        @Localizer["Copy"]
+                    </button>
+                </div>
+                <div class="card-body">
+                    <p class="small text-muted">@Localizer["Use environment variables to update or remove individual short links via PATCH and DELETE."]</p>
+                    <pre class="bg-body-tertiary text-body border rounded p-3 mb-0"><code id="warp-manage-snippet">@manageLinkSnippet</code></pre>
+                    <p id="warp-manage-copy-status" class="small text-muted mb-0 mt-1" role="status"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/scripts/command-copy.js" asp-append-version="true"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const copyKeyBtn = document.getElementById('copy-new-api-key');
+            const keyEl = document.getElementById('new-api-key');
+            const statusEl = document.getElementById('new-api-key-copy-status');
+            if (copyKeyBtn && keyEl) {
+                copyKeyBtn.addEventListener('click', async function () {
+                    try {
+                        await navigator.clipboard.writeText(keyEl.textContent.trim());
+                        if (statusEl) statusEl.textContent = '@Localizer["Copied to clipboard."]';
+                    } catch {
+                        if (statusEl) statusEl.textContent = '@Localizer["Select and copy the key manually."]';
+                    }
+                });
+            }
+            if (window.initCommandCopyButtons) {
+                window.initCommandCopyButtons({
+                    copiedText: '@Localizer["Copied to clipboard."]',
+                    failedText: '@Localizer["Copy failed. Please copy manually."]'
+                });
+            }
+        });
+    </script>
+}
