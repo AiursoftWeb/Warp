@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Net;
 using Aiursoft.Warp.Sqlite;
 using Microsoft.EntityFrameworkCore;
@@ -125,7 +126,7 @@ public class WarpApiKeysTests : FunctionalTestBase
 
         // Reject Edit beyond 100 years
         var editToken = await GetAntiCsrfToken($"/ApiKey/Edit/{keyId}");
-        var overCapDate = DateTime.UtcNow.AddDays(36505).ToString("yyyy-MM-ddTHH:mm:ssZ");
+        var overCapDate = DateTime.UtcNow.AddDays(36505).ToString("yyyy-MM-ddTHH:mm:ssZ", CultureInfo.InvariantCulture);
         var invalidEditResp = await Http.PostAsync($"/ApiKey/Edit/{keyId}", new FormUrlEncodedContent(new Dictionary<string, string>
         {
             { "Id", keyId.ToString() },
@@ -137,7 +138,7 @@ public class WarpApiKeysTests : FunctionalTestBase
 
         // Valid non-rotating Edit
         editToken = await GetAntiCsrfToken($"/ApiKey/Edit/{keyId}");
-        var validExpiry = DateTime.UtcNow.AddDays(3650).ToString("yyyy-MM-ddTHH:mm:ssZ");
+        var validExpiry = DateTime.UtcNow.AddDays(3650).ToString("yyyy-MM-ddTHH:mm:ssZ", CultureInfo.InvariantCulture);
         var validEditResp = await Http.PostAsync($"/ApiKey/Edit/{keyId}", new FormUrlEncodedContent(new Dictionary<string, string>
         {
             { "Id", keyId.ToString() },
@@ -270,7 +271,7 @@ public class WarpApiKeysTests : FunctionalTestBase
         {
             { "Id", keyId.ToString() },
             { "Name", "Hijack" },
-            { "ExpirationTime", DateTime.UtcNow.AddDays(30).ToString("yyyy-MM-ddTHH:mm:ssZ") },
+            { "ExpirationTime", DateTime.UtcNow.AddDays(30).ToString("yyyy-MM-ddTHH:mm:ssZ", CultureInfo.InvariantCulture) },
             { "__RequestVerificationToken", csrf }
         }));
         Assert.AreEqual(HttpStatusCode.NotFound, editPostResp.StatusCode);
