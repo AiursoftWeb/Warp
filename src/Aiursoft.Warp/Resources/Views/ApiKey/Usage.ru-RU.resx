@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>Ключ API создан!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Активен</value>
+  </data>
+  <data name="Authenticate requests to /api/links by passing this key in the X-API-Key HTTP header." xml:space="preserve">
+    <value>Для аутентификации запросов к /api/links передайте этот ключ в HTTP-заголовке X-API-Key.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Назад к API-ключам</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>Скопировано в буфер обмена.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Копировать</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>Не удалось скопировать. Скопируйте вручную.</value>
+  </data>
+  <data name="Create a Short Link (curl)" xml:space="preserve">
+    <value>Создать короткую ссылку (curl)</value>
+  </data>
+  <data name="Create a new short link owned by your account using POST /api/links." xml:space="preserve">
+    <value>Создайте новую короткую ссылку, принадлежащую вашему аккаунту, с помощью POST /api/links.</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Изменить</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Истёк</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Срок действия</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Скоро истечёт</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Префикс ключа</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Последнее использование</value>
+  </data>
+  <data name="List Your Links (curl)" xml:space="preserve">
+    <value>Список ваших ссылок (curl)</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Никогда</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Скопируйте ваш новый API-ключ сейчас. Вы не сможете увидеть его снова!</value>
+  </data>
+  <data name="Retrieve all short links created under your account with GET /api/links." xml:space="preserve">
+    <value>Получите все короткие ссылки, созданные в вашем аккаунте, с помощью GET /api/links.</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>Выделите и скопируйте ключ вручную.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Отображается один раз</value>
+  </data>
+  <data name="Store this secret in your password manager or CI/CD masked variables. Never embed keys in URLs, source control, or logs." xml:space="preserve">
+    <value>Сохраните этот секрет в менеджере паролей или в замаскированных переменных CI/CD. Никогда не включайте ключи в URL, системы контроля версий или журналы.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Всего вызовов</value>
+  </data>
+  <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
+    <value>Обновление и удаление ссылок (Shell)</value>
+  </data>
+  <data name="Use environment variables to update or remove individual short links via PATCH and DELETE." xml:space="preserve">
+    <value>Используйте переменные окружения для обновления или удаления отдельных коротких ссылок с помощью PATCH и DELETE.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Ваш новый ключ API</value>
+  </data>
+
+</root>

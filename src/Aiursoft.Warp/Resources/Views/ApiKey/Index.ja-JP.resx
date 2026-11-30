@@ -21,14 +21,53 @@
       <data name="API Key" xml:space="preserve">
     <value>APIキー</value>
   </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>APIキー</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>APIキーが無効になりました。</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>APIキーが更新されました。</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>APIキーのページネーション</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>操作</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>有効</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>有効なキー</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>すべて</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>このAPIキーを削除してもよろしいですか？</value>
   </data>
+  <data name="Automate short links with personal API keys" xml:space="preserve">
+    <value>パーソナルAPIキーでショートリンクを自動化</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>フィルターをクリア</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>列の並び替え</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>新しいキーを作成</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>最初のキーを作成する</value>
+  </data>
+  <data name="Create a personal API key to authenticate scripts, bots, or services against /api/links using the X-API-Key header." xml:space="preserve">
+    <value>X-API-Keyヘッダーを使用して、/api/linksに対するスクリプト、ボット、またはサービスの認証に使用する個人用APIキーを作成します。</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>作成日時</value>
@@ -36,11 +75,38 @@
   <data name="Delete" xml:space="preserve">
     <value>削除</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>編集</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>期限切れ</value>
+  </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>期限切れのキー</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>有効期限</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>まもなく期限切れ</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>最も近い期限順</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>ステータスで絞り込む</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>最終使用</value>
+  </data>
+  <data name="Manage personal Warp API keys to create, inspect, update, and delete short links via X-API-Key." xml:space="preserve">
+    <value>X-API-Key を使用して、短縮リンクの作成、確認、更新、削除を行うための個人用 Warp API キーを管理します。</value>
+  </data>
   <data name="Manage your API keys" xml:space="preserve">
     <value>APIキーの管理</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>呼び出し回数順</value>
   </data>
   <data name="My API Keys" xml:space="preserve">
     <value>私のAPIキー</value>
@@ -48,11 +114,53 @@
   <data name="Name" xml:space="preserve">
     <value>名前</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>名前 / キー</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>期限なし</value>
   </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>新しい順</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>次へ</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>現在のフィルターに一致するAPIキーがありません。</value>
+  </data>
+  <data name="Personal API keys grant access only to short links owned by your account. To rotate a key without downtime, create a replacement, update your client, and then delete the old key." xml:space="preserve">
+    <value>パーソナルAPIキーは、あなたのアカウントが所有するショートリンクへのアクセス権のみを付与します。ダウンタイムなしでキーをローテーションするには、代替キーを作成し、クライアントを更新してから、古いキーを削除してください。</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>前へ</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>最近使用</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>APIキーを検索</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>名前またはプレフィックスを検索...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>APIキーの並び替え</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>ステータス / 有効期限</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>総呼び出し数</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>使用状況</value>
+  </data>
   <data name="You don&apos;t have any API keys yet." xml:space="preserve">
     <value>まだAPIキーがありません。</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>あなたのAPIキー</value>
   </data>
 
 </root>

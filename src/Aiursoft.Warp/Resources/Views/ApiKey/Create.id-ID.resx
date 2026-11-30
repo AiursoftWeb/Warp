@@ -18,8 +18,32 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to List" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>1 Hari</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1 Bulan</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1 Minggu</value>
+  </data>
+  <data name="1 Year" xml:space="preserve">
+    <value>1 Tahun</value>
+  </data>
+  <data name="10 Years" xml:space="preserve">
+    <value>10 Tahun</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 Tahun</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Nama untuk membantu Anda mengidentifikasi di mana kunci ini digunakan.</value>
+  </data>
+  <data name="Back to List" xml:space="preserve">
     <value>Kembali ke Daftar</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Batal</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>Buat</value>
@@ -27,11 +51,35 @@
   <data name="Create API Key" xml:space="preserve">
     <value>Buat Kunci API</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>Buat Kunci API Baru</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>Masa Kedaluwarsa</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Nama Ramah</value>
+  </data>
+  <data name="Generate Key" xml:space="preserve">
+    <value>Buat Kunci</value>
+  </data>
+  <data name="Generate a personal credential to manage your Warp short links over the HTTP API." xml:space="preserve">
+    <value>Buat kredensial pribadi untuk mengelola tautan pendek Warp Anda melalui API HTTP.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Kunci kedaluwarsa secara otomatis (maksimum 100 tahun). Anda dapat menyesuaikan waktu kedaluwarsa nanti tanpa memutar kunci.</value>
+  </data>
   <data name="Leave empty for no expiration." xml:space="preserve">
     <value>Biarkan kosong agar tidak kedaluwarsa.</value>
   </data>
   <data name="New API Key Details" xml:space="preserve">
     <value>Detail Kunci API Baru</value>
+  </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>Detail Kunci Baru</value>
+  </data>
+  <data name="e.g. Marketing Automation, Docs Bot" xml:space="preserve">
+    <value>mis. Otomasi Pemasaran, Bot Dokumen</value>
   </data>
   <data name="e.g. My App" xml:space="preserve">
     <value>misalnya Aplikasi Saya</value>

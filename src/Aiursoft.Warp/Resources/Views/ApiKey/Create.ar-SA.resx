@@ -18,8 +18,32 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to List" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>يوم واحد</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>شهر واحد</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>أسبوع واحد</value>
+  </data>
+  <data name="1 Year" xml:space="preserve">
+    <value>سنة واحدة</value>
+  </data>
+  <data name="10 Years" xml:space="preserve">
+    <value>10 سنوات</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 سنوات</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>اسم يساعدك على تحديد مكان استخدام هذا المفتاح.</value>
+  </data>
+  <data name="Back to List" xml:space="preserve">
     <value>العودة إلى القائمة</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>إلغاء</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>إنشاء</value>
@@ -27,11 +51,35 @@
   <data name="Create API Key" xml:space="preserve">
     <value>إنشاء مفتاح API</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>إنشاء مفتاح API جديد</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>انتهاء الصلاحية</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>الاسم الوصفي</value>
+  </data>
+  <data name="Generate Key" xml:space="preserve">
+    <value>توليد المفتاح</value>
+  </data>
+  <data name="Generate a personal credential to manage your Warp short links over the HTTP API." xml:space="preserve">
+    <value>أنشئ بيانات اعتماد شخصية لإدارة روابط Warp المختصرة عبر واجهة HTTP API.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>تنتهي صلاحية المفاتيح تلقائيًا (الحد الأقصى 100 سنوات). يمكنك تعديل وقت الانتهاء لاحقًا دون تدوير المفتاح.</value>
+  </data>
   <data name="Leave empty for no expiration." xml:space="preserve">
     <value>اتركه فارغًا لعدم وجود تاريخ انتهاء.</value>
   </data>
   <data name="New API Key Details" xml:space="preserve">
     <value>تفاصيل مفتاح API الجديد</value>
+  </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>تفاصيل المفتاح الجديد</value>
+  </data>
+  <data name="e.g. Marketing Automation, Docs Bot" xml:space="preserve">
+    <value>مثال: أتمتة التسويق، روبوت المستندات</value>
   </data>
   <data name="e.g. My App" xml:space="preserve">
     <value>مثلاً: تطبيقي</value>

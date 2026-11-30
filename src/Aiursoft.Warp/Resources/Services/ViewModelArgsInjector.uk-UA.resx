@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Usage" xml:space="preserve">
+    <value>Використання API-ключа</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>Ключі API</value>
   </data>
   <data name="Access Denied" xml:space="preserve">
@@ -72,6 +75,9 @@
   <data name="Dashboard" xml:space="preserve">
     <value>Панель керування</value>
   </data>
+  <data name="Delete API Key" xml:space="preserve">
+    <value>Видалити API-ключ</value>
+  </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Видалити обліковий запис</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Каталог</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>Редагувати API-ключ</value>
   </data>
   <data name="Edit Link" xml:space="preserve">
     <value>Редагувати посилання</value>

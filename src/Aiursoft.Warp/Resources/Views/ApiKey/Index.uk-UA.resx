@@ -21,14 +21,53 @@
       <data name="API Key" xml:space="preserve">
     <value>Ключ API</value>
   </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>Ключі API</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API-ключ відкликано.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>Ключ API оновлено.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Навігація по сторінках API-ключів</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Дії</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Активні</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Активні ключі</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Усі</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>Ви впевнені, що хочете видалити цей API-ключ?</value>
   </data>
+  <data name="Automate short links with personal API keys" xml:space="preserve">
+    <value>Автоматизуйте короткі посилання з особистими API-ключами</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Очистити фільтри</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Сортування за колонкою</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Створити новий ключ</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Створіть свій перший ключ</value>
+  </data>
+  <data name="Create a personal API key to authenticate scripts, bots, or services against /api/links using the X-API-Key header." xml:space="preserve">
+    <value>Створіть особистий API-ключ для автентифікації скриптів, ботів або сервісів за адресою /api/links за допомогою заголовка X-API-Key.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Створено</value>
@@ -36,11 +75,38 @@
   <data name="Delete" xml:space="preserve">
     <value>Видалити</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Редагувати</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Протерміновано</value>
+  </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>Прострочені ключі</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Термін дії</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Скоро закінчаться</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Скорочення найближчим часом</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Фільтрувати за статусом</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Останнє використання</value>
+  </data>
+  <data name="Manage personal Warp API keys to create, inspect, update, and delete short links via X-API-Key." xml:space="preserve">
+    <value>Керуйте особистими API-ключами Warp для створення, перегляду, оновлення та видалення коротких посилань через X-API-Key.</value>
+  </data>
   <data name="Manage your API keys" xml:space="preserve">
     <value>Керуйте своїми API-ключами</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Найбільше викликів</value>
   </data>
   <data name="My API Keys" xml:space="preserve">
     <value>Мої API-ключа</value>
@@ -48,11 +114,53 @@
   <data name="Name" xml:space="preserve">
     <value>Назва</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Назва / Ключ</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>Ніколи</value>
   </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Спочатку найновіші</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Далі</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Жоден API-ключ не відповідає вашому поточному фільтру.</value>
+  </data>
+  <data name="Personal API keys grant access only to short links owned by your account. To rotate a key without downtime, create a replacement, update your client, and then delete the old key." xml:space="preserve">
+    <value>Особисті API-ключі надають доступ лише до скорочених посилань, що належать вашому обліковому запису. Щоб замінити ключ без перерви в роботі, створіть новий ключ, оновіть свій клієнт, а потім видаліть старий ключ.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Попередній</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Нещодавно використані</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Пошук API-ключів</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Пошук за назвою або префіксом...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Сортування API-ключів</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Статус / Діє до</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Загальна кількість викликів</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Використання</value>
+  </data>
   <data name="You don&apos;t have any API keys yet." xml:space="preserve">
     <value>У вас ще немає жодних API-ключів.</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>Ваші API-ключі</value>
   </data>
 
 </root>

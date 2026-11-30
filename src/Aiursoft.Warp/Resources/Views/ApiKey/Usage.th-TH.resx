@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>สร้าง API Key แล้ว!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>ใช้งานอยู่</value>
+  </data>
+  <data name="Authenticate requests to /api/links by passing this key in the X-API-Key HTTP header." xml:space="preserve">
+    <value>ตรวจสอบสิทธิ์คำขอไปยัง /api/links โดยส่งคีย์นี้ใน HTTP header X-API-Key</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>กลับไปที่ API Keys</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>คัดลอกไปยังคลิปบอร์ดแล้ว</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>คัดลอก</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>การคัดลอกไม่สำเร็จ กรุณาคัดลอกด้วยตนเอง</value>
+  </data>
+  <data name="Create a Short Link (curl)" xml:space="preserve">
+    <value>สร้างลิงก์สั้น (curl)</value>
+  </data>
+  <data name="Create a new short link owned by your account using POST /api/links." xml:space="preserve">
+    <value>สร้างลิงก์สั้นใหม่ที่เป็นของคุณโดยใช้ POST /api/links.</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>แก้ไข</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>หมดอายุ</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>หมดอายุ</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>ใกล้หมดอายุ</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>คำนำหน้าคีย์</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>ครั้งสุดท้ายที่ใช้</value>
+  </data>
+  <data name="List Your Links (curl)" xml:space="preserve">
+    <value>แสดงรายการลิงก์ของคุณ (curl)</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>ไม่มีวัน</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>กรุณาคัดลอกคีย์ API ใหม่ของคุณตอนนี้ คุณจะไม่เห็นมันอีกต่อไป!</value>
+  </data>
+  <data name="Retrieve all short links created under your account with GET /api/links." xml:space="preserve">
+    <value>เรียกดูลิงก์สั้นทั้งหมดที่สร้างขึ้นภายใต้บัญชีของคุณด้วย GET /api/links.</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>เลือกและคัดลอกคีย์ด้วยตนเอง</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>แสดงเพียงครั้งเดียว</value>
+  </data>
+  <data name="Store this secret in your password manager or CI/CD masked variables. Never embed keys in URLs, source control, or logs." xml:space="preserve">
+    <value>จัดเก็บความลับนี้ในโปรแกรมจัดการรหัสผ่านของคุณหรือตัวแปรแบบซ่อนใน CI/CD ห้ามฝังคีย์ไว้ใน URL ระบบควบคุมเวอร์ชัน หรือบันทึกการทำงาน</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>จำนวนการเรียกใช้ทั้งหมด</value>
+  </data>
+  <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
+    <value>อัปเดตและลบลิงก์ (Shell)</value>
+  </data>
+  <data name="Use environment variables to update or remove individual short links via PATCH and DELETE." xml:space="preserve">
+    <value>ใช้ตัวแปรสภาพแวดล้อมเพื่ออัปเดตหรือลบลิงก์สั้นรายรายการผ่าน PATCH และ DELETE</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>คีย์ API ใหม่ของคุณ</value>
+  </data>
+
+</root>

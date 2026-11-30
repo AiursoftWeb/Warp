@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="API Keys" xml:space="preserve">
+      <data name="API Key Usage" xml:space="preserve">
+    <value>Uso de la clave API</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
     <value>Claves de la API</value>
   </data>
   <data name="Access Denied" xml:space="preserve">
@@ -75,6 +78,9 @@
   <data name="Dashboard" xml:space="preserve">
     <value>Panel de control</value>
   </data>
+  <data name="Delete API Key" xml:space="preserve">
+    <value>Eliminar clave de API</value>
+  </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Eliminar cuenta</value>
   </data>
@@ -89,6 +95,9 @@
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Directorio</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>Editar clave API</value>
   </data>
   <data name="Edit Link" xml:space="preserve">
     <value>Editar enlace</value>

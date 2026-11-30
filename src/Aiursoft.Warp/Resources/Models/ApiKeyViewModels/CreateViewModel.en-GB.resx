@@ -21,8 +21,20 @@
       <data name="Expiration" xml:space="preserve">
     <value>Expiry</value>
   </data>
+  <data name="Expiration must be between {1} day and 100 years ({2} days)." xml:space="preserve">
+    <value>Expiration must be between {1} day and 100 years ({2} days).</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Friendly Name</value>
+  </data>
   <data name="Key Name" xml:space="preserve">
     <value>Key Name</value>
+  </data>
+  <data name="The {0} cannot exceed {1} characters." xml:space="preserve">
+    <value>The {0} cannot exceed {1} characters.</value>
+  </data>
+  <data name="The {0} is required." xml:space="preserve">
+    <value>The {0} is required.</value>
   </data>
 
 </root>

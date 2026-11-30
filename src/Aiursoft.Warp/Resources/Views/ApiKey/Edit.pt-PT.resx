@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 Ano</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 Anos</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 Anos</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 Dias</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Criado</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>Editar Chave da API</value>
+  </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Tempo de Expiração</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>A data de expiração é obrigatória e não pode exceder 100 anos a partir de agora.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Nome Amigável</value>
+  </data>
+  <data name="Key Details" xml:space="preserve">
+    <value>Detalhes da Chave</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefixo da Chave</value>
+  </data>
+  <data name="Key Summary" xml:space="preserve">
+    <value>Resumo da Chave</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Última utilização</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nunca</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>Guardar Alterações</value>
+  </data>
+  <data name="Saving keeps the same key. Existing integrations do not need to update their X-API-Key header." xml:space="preserve">
+    <value>Guardar mantém a mesma chave. As integrações existentes não precisam de atualizar o cabeçalho X-API-Key.</value>
+  </data>
+  <data name="This legacy key currently has no expiration date. Saving will apply the expiration time shown above." xml:space="preserve">
+    <value>Esta chave legada atualmente não tem data de expiração. Ao guardar, será aplicada a hora de expiração indicada acima.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total de Chamadas</value>
+  </data>
+  <data name="Update key name or expiration time without rotating the secret." xml:space="preserve">
+    <value>Atualizar o nome da chave ou o tempo de expiração sem rodar o segredo.</value>
+  </data>
+
+</root>

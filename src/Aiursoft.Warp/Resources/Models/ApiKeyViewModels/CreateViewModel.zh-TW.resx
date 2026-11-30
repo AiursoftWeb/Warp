@@ -21,8 +21,20 @@
       <data name="Expiration" xml:space="preserve">
     <value>到期時間</value>
   </data>
+  <data name="Expiration must be between {1} day and 100 years ({2} days)." xml:space="preserve">
+    <value>到期日必須介於 {1} 天與 100 年（{2} 天）之間。</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>友善名稱</value>
+  </data>
   <data name="Key Name" xml:space="preserve">
     <value>金鑰名稱</value>
+  </data>
+  <data name="The {0} cannot exceed {1} characters." xml:space="preserve">
+    <value>{0} 不得超過 {1} 個字元。</value>
+  </data>
+  <data name="The {0} is required." xml:space="preserve">
+    <value>{0} 為必填項目。</value>
   </data>
 
 </root>

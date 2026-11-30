@@ -21,14 +21,53 @@
       <data name="API Key" xml:space="preserve">
     <value>एपीआई कुंजी</value>
   </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>API कुंजियाँ</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API कुंजी रद्द कर दी गई।</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>API कुंजी अपडेट की गई।</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API कुंजियों पृथकरण</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>कार्रवाइयाँ</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>सक्रिय</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>सक्रिय कुंजियाँ</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>सभी</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>क्या आप वाकई इस API कुंजी को हटाना चाहते हैं?</value>
   </data>
+  <data name="Automate short links with personal API keys" xml:space="preserve">
+    <value>व्यक्तिगत API कुंजियों के साथ शॉर्ट लिंक स्वचालित करें</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>फ़िल्टर हटाएँ</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>बंद करें</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>कॉलम क्रमबद्ध करें</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>नया कुंजी बनाएं</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>अपना पहला कुंजी बनाएं</value>
+  </data>
+  <data name="Create a personal API key to authenticate scripts, bots, or services against /api/links using the X-API-Key header." xml:space="preserve">
+    <value>X-API-Key हेडर का उपयोग करके /api/links के विरुद्ध स्क्रिप्ट, बॉट या सेवाओं की प्रमाणीकरण के लिए एक व्यक्तिगत API की बनाएं।</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>बनाया गया</value>
@@ -36,11 +75,38 @@
   <data name="Delete" xml:space="preserve">
     <value>हटाएं</value>
   </data>
+  <data name="Edit" xml:space="preserve">
+    <value>संपादित करें</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>समाप्त</value>
+  </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>समाप्त कुंजियाँ</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>समाप्त होता है</value>
   </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>जल्द समाप्त हो रहा है</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>जल्द ही समाप्त होने वाले</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>स्थिति के अनुसार फ़िल्टर करें</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>अंतिम उपयोग</value>
+  </data>
+  <data name="Manage personal Warp API keys to create, inspect, update, and delete short links via X-API-Key." xml:space="preserve">
+    <value>वार्प API कीज़ का प्रबंधन करें ताकि X-API-Key के माध्यम से शॉर्ट लिंक बनाए जा सकें, जांचे जा सकें, अपडेट किए जा सकें और हटाए जा सकें।</value>
+  </data>
   <data name="Manage your API keys" xml:space="preserve">
     <value>अपनी API कुंजियाँ प्रबंधित करें</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>सबसे अधिक कॉल</value>
   </data>
   <data name="My API Keys" xml:space="preserve">
     <value>मेरी एपीआई कुंजियाँ</value>
@@ -48,11 +114,53 @@
   <data name="Name" xml:space="preserve">
     <value>नाम</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>नाम / कुंजी</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>कभी नहीं</value>
   </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>नवीनतम पहले</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>अगला</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>कोई API कुंजी आपके वर्तमान फ़िल्टर से मेल नहीं खाती।</value>
+  </data>
+  <data name="Personal API keys grant access only to short links owned by your account. To rotate a key without downtime, create a replacement, update your client, and then delete the old key." xml:space="preserve">
+    <value>व्यक्तिगत API कुंजियाँ केवल आपके खाते से जुड़े शॉर्ट लिंक तक पहुंच प्रदान करती हैं। बिना किसी डाउनटाइम के कुंजी को बदलने के लिए, एक प्रतिस्थापन बनाएं, अपने क्लाइंट को अपडेट करें, और फिर पुरानी कुंजी को हटा दें।</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>पिछला</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>हाल में उपयोग किया गया</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>API कुंजियों की खोज करें</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>नाम या प्रिफिक्स खोजें...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>API कुंजियों को क्रमबद्ध करें</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>स्थिति / समाप्ति</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>कुल कॉल</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>उपयोग</value>
+  </data>
   <data name="You don&apos;t have any API keys yet." xml:space="preserve">
     <value>आपके पास अभी तक कोई API कुंजी नहीं है।</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>आपके API कुंजियाँ</value>
   </data>
 
 </root>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>API Anahtarı Oluşturuldu!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Authenticate requests to /api/links by passing this key in the X-API-Key HTTP header." xml:space="preserve">
+    <value>/api/links isteklerini kimlik doğrulamak için bu anahtarı X-API-Key HTTP başlığından gönderin.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>API Anahtarlarına Dön</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>Pano&apos;ya kopyalandı.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>Kopyalama başarısız oldu. Lütfen manuel olarak kopyalayın.</value>
+  </data>
+  <data name="Create a Short Link (curl)" xml:space="preserve">
+    <value>Kısa Bağlantı Oluştur (curl)</value>
+  </data>
+  <data name="Create a new short link owned by your account using POST /api/links." xml:space="preserve">
+    <value>POST /api/links kullanarak hesabınıza ait yeni bir kısa bağlantı oluşturun.</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Süresi Doldu</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Son Kullanma Tarihi</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Yakında Son Kullanma Tarihi</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Anahtar Öneki</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Son Kullanım</value>
+  </data>
+  <data name="List Your Links (curl)" xml:space="preserve">
+    <value>Bağlantılarınızı Listele (curl)</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Asla</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Lütfen yeni API anahtarınızı şimdi kopyalayın. Tekrar göremeyeceksiniz!</value>
+  </data>
+  <data name="Retrieve all short links created under your account with GET /api/links." xml:space="preserve">
+    <value>Hesabınız altında oluşturulan tüm kısa bağlantıları GET /api/links ile getirin.</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>Anahtarı elle seçin ve kopyalayın.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Bir Kez Gösterildi</value>
+  </data>
+  <data name="Store this secret in your password manager or CI/CD masked variables. Never embed keys in URLs, source control, or logs." xml:space="preserve">
+    <value>Bu sırrı parola yöneticinize veya CI/CD maskelenmiş değişkenlerinize kaydedin. Anahtarları asla URL&apos;lerde, kaynak kodu yönetiminde veya günlüklerde gömme.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Toplam Çağrılar</value>
+  </data>
+  <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
+    <value>Bağlantıları Güncelle ve Sil (Shell)</value>
+  </data>
+  <data name="Use environment variables to update or remove individual short links via PATCH and DELETE." xml:space="preserve">
+    <value>Ortam değişkenlerini kullanarak PATCH ve DELETE ile bireysel kısaltılmış bağlantıları güncelleyin veya kaldırın.</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Yeni API Anahtarınız</value>
+  </data>
+
+</root>

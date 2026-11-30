@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>API 金鑰已建立！</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>啟用中</value>
+  </data>
+  <data name="Authenticate requests to /api/links by passing this key in the X-API-Key HTTP header." xml:space="preserve">
+    <value>將此金鑰放入 X-API-Key HTTP 標頭中，即可對 /api/links 的請求進行驗證。</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>返回 API 金鑰</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>已複製到剪貼簿。</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>複製</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>複製失敗。請手動複製。</value>
+  </data>
+  <data name="Create a Short Link (curl)" xml:space="preserve">
+    <value>建立短連結（curl）</value>
+  </data>
+  <data name="Create a new short link owned by your account using POST /api/links." xml:space="preserve">
+    <value>使用 POST /api/links 建立一個由您的帳戶擁有的新短連結。</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>編輯</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>已過期</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>到期日</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>即將過期</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>金鑰前綴</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>最後使用</value>
+  </data>
+  <data name="List Your Links (curl)" xml:space="preserve">
+    <value>列出您的連結 (curl)</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>永不過期</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>請立即複製您的新 API 金鑰。之後將無法再次查看！</value>
+  </data>
+  <data name="Retrieve all short links created under your account with GET /api/links." xml:space="preserve">
+    <value>使用 GET /api/links 擷取您帳戶下建立的所有短連結。</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>請手動選取並複製金鑰。</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>僅顯示一次</value>
+  </data>
+  <data name="Store this secret in your password manager or CI/CD masked variables. Never embed keys in URLs, source control, or logs." xml:space="preserve">
+    <value>請將此金鑰儲存於您的密碼管理器或 CI/CD 遮罩變數中。切勿將金鑰嵌入 URL、版本控制系統或日誌中。</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>總呼叫次數</value>
+  </data>
+  <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
+    <value>更新與刪除連結（Shell）</value>
+  </data>
+  <data name="Use environment variables to update or remove individual short links via PATCH and DELETE." xml:space="preserve">
+    <value>使用環境變數透過 PATCH 和 DELETE 更新或移除個別簡短連結。</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>您的新 API 金鑰</value>
+  </data>
+
+</root>

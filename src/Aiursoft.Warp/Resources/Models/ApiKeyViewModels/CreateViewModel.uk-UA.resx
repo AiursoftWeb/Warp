@@ -21,8 +21,20 @@
       <data name="Expiration" xml:space="preserve">
     <value>Термін дії</value>
   </data>
+  <data name="Expiration must be between {1} day and 100 years ({2} days)." xml:space="preserve">
+    <value>Термін дії має бути між {1} днієм і 100 роками ({2} днів).</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Зручна назва</value>
+  </data>
   <data name="Key Name" xml:space="preserve">
     <value>Назва ключа</value>
+  </data>
+  <data name="The {0} cannot exceed {1} characters." xml:space="preserve">
+    <value>{0} не може перевищувати {1} символів.</value>
+  </data>
+  <data name="The {0} is required." xml:space="preserve">
+    <value>{0} обов&apos;язкове.</value>
   </data>
 
 </root>

@@ -18,8 +18,32 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to List" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>1 วัน</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1 เดือน</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1 สัปดาห์</value>
+  </data>
+  <data name="1 Year" xml:space="preserve">
+    <value>1 ปี</value>
+  </data>
+  <data name="10 Years" xml:space="preserve">
+    <value>10 ปี</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 ปี</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>ชื่อเพื่อช่วยให้คุณระบุได้ว่าคีย์นี้ถูกใช้ที่ใด</value>
+  </data>
+  <data name="Back to List" xml:space="preserve">
     <value>กลับไปยังรายการ</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ยกเลิก</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>สร้าง</value>
@@ -27,11 +51,35 @@
   <data name="Create API Key" xml:space="preserve">
     <value>สร้างคีย์ API</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>สร้างคีย์ API ใหม่</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>วันหมดอายุ</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>ชื่อเรียก</value>
+  </data>
+  <data name="Generate Key" xml:space="preserve">
+    <value>สร้างคีย์</value>
+  </data>
+  <data name="Generate a personal credential to manage your Warp short links over the HTTP API." xml:space="preserve">
+    <value>สร้างข้อมูลรับรองส่วนบุคคลเพื่อจัดการลิงก์สั้น Warp ของคุณผ่าน HTTP API</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>คีย์จะหมดอายุโดยอัตโนมัติ (สูงสุด 100 ปี) คุณสามารถปรับเวลาหมดอายุได้ในภายหลังโดยไม่ต้องหมุนคีย์</value>
+  </data>
   <data name="Leave empty for no expiration." xml:space="preserve">
     <value>ปล่อยว่างไว้หากไม่ต้องการกำหนดวันหมดอายุ</value>
   </data>
   <data name="New API Key Details" xml:space="preserve">
     <value>รายละเอียดคีย์ API ใหม่</value>
+  </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>รายละเอียดคีย์ใหม่</value>
+  </data>
+  <data name="e.g. Marketing Automation, Docs Bot" xml:space="preserve">
+    <value>เช่น Marketing Automation, Docs Bot</value>
   </data>
   <data name="e.g. My App" xml:space="preserve">
     <value>เช่น แอปของฉัน</value>

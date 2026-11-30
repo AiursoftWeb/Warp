@@ -21,8 +21,20 @@
       <data name="Expiration" xml:space="preserve">
     <value>Wygaśnięcie</value>
   </data>
+  <data name="Expiration must be between {1} day and 100 years ({2} days)." xml:space="preserve">
+    <value>Ważność musi wynosić od {1} dnia do 100 lat ({2} dni).</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Przyjazna nazwa</value>
+  </data>
   <data name="Key Name" xml:space="preserve">
     <value>Nazwa klucza</value>
+  </data>
+  <data name="The {0} cannot exceed {1} characters." xml:space="preserve">
+    <value>{0} nie może przekraczać {1} znaków.</value>
+  </data>
+  <data name="The {0} is required." xml:space="preserve">
+    <value>Pole {0} jest wymagane.</value>
   </data>
 
 </root>

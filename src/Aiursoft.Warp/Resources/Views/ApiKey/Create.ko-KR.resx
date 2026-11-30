@@ -18,8 +18,32 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to List" xml:space="preserve">
+      <data name="1 Day" xml:space="preserve">
+    <value>1일</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1개월</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1주</value>
+  </data>
+  <data name="1 Year" xml:space="preserve">
+    <value>1년</value>
+  </data>
+  <data name="10 Years" xml:space="preserve">
+    <value>10년</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100년</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>이 키가 어디에 사용되는지 식별하는 데 도움이 되는 이름입니다.</value>
+  </data>
+  <data name="Back to List" xml:space="preserve">
     <value>목록으로 돌아가기</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>취소</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>생성</value>
@@ -27,11 +51,35 @@
   <data name="Create API Key" xml:space="preserve">
     <value>API 키 생성</value>
   </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>새로운 API 키 생성</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>만료</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>표시 이름</value>
+  </data>
+  <data name="Generate Key" xml:space="preserve">
+    <value>키 생성</value>
+  </data>
+  <data name="Generate a personal credential to manage your Warp short links over the HTTP API." xml:space="preserve">
+    <value>HTTP API를 통해 Warp 단축 링크를 관리할 수 있는 개인 자격 증명을 생성합니다.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>키는 자동으로 만료됩니다(최대 100년). 키를 회전하지 않고도 나중에 만료 시간을 조정할 수 있습니다.</value>
+  </data>
   <data name="Leave empty for no expiration." xml:space="preserve">
     <value>만료 없음을 원하면 비워두세요.</value>
   </data>
   <data name="New API Key Details" xml:space="preserve">
     <value>새 API 키 세부 정보</value>
+  </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>새 키 정보</value>
+  </data>
+  <data name="e.g. Marketing Automation, Docs Bot" xml:space="preserve">
+    <value>예: 마케팅 자동화, 문서 봇</value>
   </data>
   <data name="e.g. My App" xml:space="preserve">
     <value>예: 내 앱</value>
