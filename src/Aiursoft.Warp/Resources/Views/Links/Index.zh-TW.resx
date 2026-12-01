@@ -21,6 +21,9 @@
       <data name="Actions" xml:space="preserve">
     <value>操作</value>
   </data>
+  <data name="Actions for {0}" xml:space="preserve">
+    <value>{0} 的操作</value>
+  </data>
   <data name="Active" xml:space="preserve">
     <value>啟用中</value>
   </data>

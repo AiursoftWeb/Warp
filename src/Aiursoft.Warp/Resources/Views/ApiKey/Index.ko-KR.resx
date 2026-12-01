@@ -36,6 +36,9 @@
   <data name="Actions" xml:space="preserve">
     <value>작업</value>
   </data>
+  <data name="Actions for {0}" xml:space="preserve">
+    <value>{0} 작업</value>
+  </data>
   <data name="Active" xml:space="preserve">
     <value>활성</value>
   </data>
@@ -144,6 +147,9 @@
   <data name="Search name or prefix..." xml:space="preserve">
     <value>이름 또는 접두사 검색...</value>
   </data>
+  <data name="Showing {0}-{1} of {2}" xml:space="preserve">
+    <value>{0}-{1} / {2} 표시 중</value>
+  </data>
   <data name="Sort API keys" xml:space="preserve">
     <value>API 키 정렬</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Total Calls" xml:space="preserve">
     <value>총 호출 수</value>
+  </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>이름 없음</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>사용량</value>

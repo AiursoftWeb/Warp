@@ -30,6 +30,9 @@
   <data name="Delete Link" xml:space="preserve">
     <value>Izbriši vezu</value>
   </data>
+  <data name="Headless" xml:space="preserve">
+    <value>Bez vlasnika</value>
+  </data>
   <data name="Original URL" xml:space="preserve">
     <value>Originalni URL</value>
   </data>

@@ -30,6 +30,9 @@
   <data name="Delete Link" xml:space="preserve">
     <value>リンクを削除</value>
   </data>
+  <data name="Headless" xml:space="preserve">
+    <value>所有者なし</value>
+  </data>
   <data name="Original URL" xml:space="preserve">
     <value>元のURL</value>
   </data>

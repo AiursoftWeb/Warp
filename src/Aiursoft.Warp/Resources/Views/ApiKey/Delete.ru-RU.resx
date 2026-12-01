@@ -63,5 +63,8 @@
   <data name="Total Calls" xml:space="preserve">
     <value>Всего вызовов</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>Без имени</value>
+  </data>
 
 </root>

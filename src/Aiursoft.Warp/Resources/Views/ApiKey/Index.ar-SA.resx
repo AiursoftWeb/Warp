@@ -36,6 +36,9 @@
   <data name="Actions" xml:space="preserve">
     <value>الإجراءات</value>
   </data>
+  <data name="Actions for {0}" xml:space="preserve">
+    <value>إجراءات {0}</value>
+  </data>
   <data name="Active" xml:space="preserve">
     <value>نشط</value>
   </data>
@@ -144,6 +147,9 @@
   <data name="Search name or prefix..." xml:space="preserve">
     <value>ابحث عن الاسم أو البادئة...</value>
   </data>
+  <data name="Showing {0}-{1} of {2}" xml:space="preserve">
+    <value>عرض {0}-{1} من {2}</value>
+  </data>
   <data name="Sort API keys" xml:space="preserve">
     <value>ترتيب مفاتيح API</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Total Calls" xml:space="preserve">
     <value>إجمالي الاستدعاءات</value>
+  </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>غير مسمى</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>الاستخدام</value>

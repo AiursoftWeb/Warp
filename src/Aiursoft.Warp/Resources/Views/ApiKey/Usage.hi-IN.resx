@@ -87,6 +87,9 @@
   <data name="Total Calls" xml:space="preserve">
     <value>कुल कॉल</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>अनाम</value>
+  </data>
   <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
     <value>लिंक अपडेट और हटाएं (शेल)</value>
   </data>

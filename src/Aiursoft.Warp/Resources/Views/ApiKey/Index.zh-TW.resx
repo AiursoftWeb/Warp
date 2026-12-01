@@ -36,6 +36,9 @@
   <data name="Actions" xml:space="preserve">
     <value>操作</value>
   </data>
+  <data name="Actions for {0}" xml:space="preserve">
+    <value>{0} 的操作</value>
+  </data>
   <data name="Active" xml:space="preserve">
     <value>啟用中</value>
   </data>
@@ -144,6 +147,9 @@
   <data name="Search name or prefix..." xml:space="preserve">
     <value>搜尋名稱或前綴...</value>
   </data>
+  <data name="Showing {0}-{1} of {2}" xml:space="preserve">
+    <value>顯示 {0}-{1}，共 {2} 筆</value>
+  </data>
   <data name="Sort API keys" xml:space="preserve">
     <value>排序 API 金鑰</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Total Calls" xml:space="preserve">
     <value>總呼叫次數</value>
+  </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>未命名</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>使用量</value>

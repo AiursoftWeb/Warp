@@ -87,6 +87,9 @@
   <data name="Total Calls" xml:space="preserve">
     <value>Total Panggilan</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>Tanpa Nama</value>
+  </data>
   <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
     <value>Perbarui &amp; Hapus Tautan (Shell)</value>
   </data>

@@ -21,6 +21,9 @@
       <data name="Actions" xml:space="preserve">
     <value>कार्रवाइयाँ</value>
   </data>
+  <data name="Actions for {0}" xml:space="preserve">
+    <value>{0} के लिए क्रियाएँ</value>
+  </data>
   <data name="Active" xml:space="preserve">
     <value>सक्रिय</value>
   </data>

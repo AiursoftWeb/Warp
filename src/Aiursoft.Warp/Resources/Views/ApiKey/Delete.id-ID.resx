@@ -63,5 +63,8 @@
   <data name="Total Calls" xml:space="preserve">
     <value>Total Panggilan</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>Tanpa Nama</value>
+  </data>
 
 </root>

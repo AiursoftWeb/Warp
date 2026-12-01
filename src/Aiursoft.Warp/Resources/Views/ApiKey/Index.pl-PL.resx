@@ -36,6 +36,9 @@
   <data name="Actions" xml:space="preserve">
     <value>Akcje</value>
   </data>
+  <data name="Actions for {0}" xml:space="preserve">
+    <value>Akcje dla {0}</value>
+  </data>
   <data name="Active" xml:space="preserve">
     <value>Aktywny</value>
   </data>
@@ -144,6 +147,9 @@
   <data name="Search name or prefix..." xml:space="preserve">
     <value>Szukaj nazwy lub prefiksu...</value>
   </data>
+  <data name="Showing {0}-{1} of {2}" xml:space="preserve">
+    <value>Wyświetlanie {0}-{1} z {2}</value>
+  </data>
   <data name="Sort API keys" xml:space="preserve">
     <value>Sortuj klucze API</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Total Calls" xml:space="preserve">
     <value>Łączna liczba wywołań</value>
+  </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>Bez nazwy</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>Wykorzystanie</value>

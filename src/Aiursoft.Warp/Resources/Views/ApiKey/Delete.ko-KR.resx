@@ -63,5 +63,8 @@
   <data name="Total Calls" xml:space="preserve">
     <value>총 호출 수</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>이름 없음</value>
+  </data>
 
 </root>

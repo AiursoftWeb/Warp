@@ -36,6 +36,9 @@
   <data name="Actions" xml:space="preserve">
     <value>Acțiuni</value>
   </data>
+  <data name="Actions for {0}" xml:space="preserve">
+    <value>Acțiuni pentru {0}</value>
+  </data>
   <data name="Active" xml:space="preserve">
     <value>Activ</value>
   </data>
@@ -144,6 +147,9 @@
   <data name="Search name or prefix..." xml:space="preserve">
     <value>Caută nume sau prefix...</value>
   </data>
+  <data name="Showing {0}-{1} of {2}" xml:space="preserve">
+    <value>Afișare {0}-{1} din {2}</value>
+  </data>
   <data name="Sort API keys" xml:space="preserve">
     <value>Sortare chei API</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Total Calls" xml:space="preserve">
     <value>Total apeluri</value>
+  </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>Fără nume</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>Utilizare</value>

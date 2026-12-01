@@ -87,6 +87,9 @@
   <data name="Total Calls" xml:space="preserve">
     <value>จำนวนการเรียกใช้ทั้งหมด</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>ไม่มีชื่อ</value>
+  </data>
   <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
     <value>อัปเดตและลบลิงก์ (Shell)</value>
   </data>
