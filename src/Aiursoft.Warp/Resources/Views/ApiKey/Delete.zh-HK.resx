@@ -63,5 +63,8 @@
   <data name="Total Calls" xml:space="preserve">
     <value>總調用次數</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>未命名</value>
+  </data>
 
 </root>

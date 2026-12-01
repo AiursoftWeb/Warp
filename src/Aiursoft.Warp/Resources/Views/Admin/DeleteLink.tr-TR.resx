@@ -30,6 +30,9 @@
   <data name="Delete Link" xml:space="preserve">
     <value>Bağlantıyı Sil</value>
   </data>
+  <data name="Headless" xml:space="preserve">
+    <value>Sahipsiz</value>
+  </data>
   <data name="Original URL" xml:space="preserve">
     <value>Orijinal URL</value>
   </data>

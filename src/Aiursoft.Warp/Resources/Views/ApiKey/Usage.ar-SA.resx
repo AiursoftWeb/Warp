@@ -87,6 +87,9 @@
   <data name="Total Calls" xml:space="preserve">
     <value>إجمالي المكالمات</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>غير مسمى</value>
+  </data>
   <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
     <value>تحديث وحذف الروابط (Shell)</value>
   </data>

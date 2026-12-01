@@ -30,6 +30,9 @@
   <data name="Delete Link" xml:space="preserve">
     <value>刪除連結</value>
   </data>
+  <data name="Headless" xml:space="preserve">
+    <value>無主</value>
+  </data>
   <data name="Original URL" xml:space="preserve">
     <value>原始網址</value>
   </data>

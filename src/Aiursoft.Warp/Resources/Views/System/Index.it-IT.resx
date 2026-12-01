@@ -124,6 +124,9 @@ Final decision: Output &quot;Environment&quot; as is.</value>
   <data name="Path" xml:space="preserve">
     <value>Percorso</value>
   </data>
+  <data name="Pending: {0}" xml:space="preserve">
+    <value>In sospeso: {0}</value>
+  </data>
   <data name="Process Architecture" xml:space="preserve">
     <value>Architettura del processo</value>
   </data>

@@ -63,5 +63,8 @@
   <data name="Total Calls" xml:space="preserve">
     <value>Appels totaux</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>Sans nom</value>
+  </data>
 
 </root>

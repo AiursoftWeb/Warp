@@ -30,6 +30,9 @@
   <data name="Delete Link" xml:space="preserve">
     <value>Διαγραφή Συνδέσμου</value>
   </data>
+  <data name="Headless" xml:space="preserve">
+    <value>Αναδιευθύνσεις</value>
+  </data>
   <data name="Original URL" xml:space="preserve">
     <value>Αρχικό URL</value>
   </data>

@@ -30,6 +30,9 @@
   <data name="Delete Link" xml:space="preserve">
     <value>Удалить ссылку</value>
   </data>
+  <data name="Headless" xml:space="preserve">
+    <value>Без владельца</value>
+  </data>
   <data name="Original URL" xml:space="preserve">
     <value>Исходный URL</value>
   </data>

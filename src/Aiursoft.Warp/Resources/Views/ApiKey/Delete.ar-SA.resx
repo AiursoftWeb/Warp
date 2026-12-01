@@ -63,5 +63,8 @@
   <data name="Total Calls" xml:space="preserve">
     <value>إجمالي المكالمات</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>غير مسمى</value>
+  </data>
 
 </root>

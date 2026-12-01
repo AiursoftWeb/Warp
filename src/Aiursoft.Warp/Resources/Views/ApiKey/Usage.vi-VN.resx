@@ -87,6 +87,9 @@
   <data name="Total Calls" xml:space="preserve">
     <value>Tổng số cuộc gọi</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>Chưa đặt tên</value>
+  </data>
   <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
     <value>Cập nhật &amp; Xóa liên kết (Shell)</value>
   </data>

@@ -87,6 +87,9 @@
   <data name="Total Calls" xml:space="preserve">
     <value>Ukupni pozivi</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>Bez imena</value>
+  </data>
   <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
     <value>Ažuriranje i brisanje veza (Shell)</value>
   </data>

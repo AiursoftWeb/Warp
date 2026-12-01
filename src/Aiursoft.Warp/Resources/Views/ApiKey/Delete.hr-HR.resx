@@ -63,5 +63,8 @@
   <data name="Total Calls" xml:space="preserve">
     <value>Ukupni pozivi</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>Bez imena</value>
+  </data>
 
 </root>

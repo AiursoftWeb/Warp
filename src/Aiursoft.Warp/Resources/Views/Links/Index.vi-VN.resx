@@ -21,6 +21,9 @@
       <data name="Actions" xml:space="preserve">
     <value>Hành động</value>
   </data>
+  <data name="Actions for {0}" xml:space="preserve">
+    <value>Thao tác cho {0}</value>
+  </data>
   <data name="Active" xml:space="preserve">
     <value>Đang hoạt động</value>
   </data>

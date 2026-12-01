@@ -87,6 +87,9 @@
   <data name="Total Calls" xml:space="preserve">
     <value>Toplam Çağrılar</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>İsimsiz</value>
+  </data>
   <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
     <value>Bağlantıları Güncelle ve Sil (Shell)</value>
   </data>

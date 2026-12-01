@@ -21,6 +21,9 @@
       <data name="Actions" xml:space="preserve">
     <value>Acțiuni</value>
   </data>
+  <data name="Actions for {0}" xml:space="preserve">
+    <value>Acțiuni pentru {0}</value>
+  </data>
   <data name="Active" xml:space="preserve">
     <value>Activ</value>
   </data>

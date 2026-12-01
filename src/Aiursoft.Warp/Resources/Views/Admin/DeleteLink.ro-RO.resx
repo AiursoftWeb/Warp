@@ -30,6 +30,9 @@
   <data name="Delete Link" xml:space="preserve">
     <value>Șterge Legătura</value>
   </data>
+  <data name="Headless" xml:space="preserve">
+    <value>Fără utilizator</value>
+  </data>
   <data name="Original URL" xml:space="preserve">
     <value>URL original</value>
   </data>

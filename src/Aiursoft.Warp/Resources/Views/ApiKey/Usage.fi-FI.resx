@@ -87,6 +87,9 @@
   <data name="Total Calls" xml:space="preserve">
     <value>Yhteensä kutsuja</value>
   </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>Nimetön</value>
+  </data>
   <data name="Update &amp; Delete Links (Shell)" xml:space="preserve">
     <value>Päivitä ja poista linkit (kuori)</value>
   </data>

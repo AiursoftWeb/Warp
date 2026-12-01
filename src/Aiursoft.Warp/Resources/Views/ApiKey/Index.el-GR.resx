@@ -36,6 +36,9 @@
   <data name="Actions" xml:space="preserve">
     <value>Ενέργειες</value>
   </data>
+  <data name="Actions for {0}" xml:space="preserve">
+    <value>Ενέργειες για {0}</value>
+  </data>
   <data name="Active" xml:space="preserve">
     <value>Ενεργή</value>
   </data>
@@ -144,6 +147,9 @@
   <data name="Search name or prefix..." xml:space="preserve">
     <value>Αναζήτηση ονόματος ή πρόθεσης...</value>
   </data>
+  <data name="Showing {0}-{1} of {2}" xml:space="preserve">
+    <value>Εμφάνιση {0}-{1} από {2}</value>
+  </data>
   <data name="Sort API keys" xml:space="preserve">
     <value>Ταξινόμηση κλειδιών API</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Total Calls" xml:space="preserve">
     <value>Συνολικές Κλήσεις</value>
+  </data>
+  <data name="Unnamed" xml:space="preserve">
+    <value>Χωρίς όνομα</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>Χρήση</value>

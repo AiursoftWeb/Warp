@@ -30,6 +30,9 @@
   <data name="Delete Link" xml:space="preserve">
     <value>Remove Link</value>
   </data>
+  <data name="Headless" xml:space="preserve">
+    <value>Headless</value>
+  </data>
   <data name="Original URL" xml:space="preserve">
     <value>Original URL</value>
   </data>
