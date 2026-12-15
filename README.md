@@ -135,7 +135,8 @@ The application defaults are defined in [`src/Aiursoft.Warp/appsettings.json`](s
   "Logging": {
     "LogLevel": {
       "Default": "Information",
-      "Microsoft.AspNetCore": "Warning"
+      "Microsoft.AspNetCore": "Warning",
+      "Microsoft.EntityFrameworkCore.Database.Command": "Warning"
     },
     "Clickhouse": {
       "Enabled": false,
