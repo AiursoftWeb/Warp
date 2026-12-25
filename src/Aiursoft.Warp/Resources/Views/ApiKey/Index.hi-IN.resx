@@ -148,7 +148,7 @@
     <value>नाम या प्रिफिक्स खोजें...</value>
   </data>
   <data name="Showing {0}-{1} of {2}" xml:space="preserve">
-    <value>{0}-{1} में से {2} दिखा रहे हैं</value>
+    <value>{2} में से {0}-{1} दिखा रहे हैं</value>
   </data>
   <data name="Sort API keys" xml:space="preserve">
     <value>API कुंजियों को क्रमबद्ध करें</value>

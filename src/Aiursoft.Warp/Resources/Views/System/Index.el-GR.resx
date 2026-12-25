@@ -34,7 +34,7 @@
     <value>Αρχιτεκτονική CPU</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Πυρήνες ΚΕΕ</value>
+    <value>Πυρήνες CPU</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
@@ -70,7 +70,7 @@
     <value>Λειτουργία GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Αριθμός Αντιχειριδίων</value>
+    <value>Αριθμός λαβών (Handles)</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Κεφαλίδα</value>

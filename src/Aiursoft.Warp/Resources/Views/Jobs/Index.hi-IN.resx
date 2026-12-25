@@ -43,7 +43,7 @@
     <value>कार्य नाम</value>
   </data>
   <data name="Last run" xml:space="preserve">
-    <value>अंतिम चाल</value>
+    <value>अंतिम निष्पादन</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
     <value>बैकग्राउंड जॉब कतारों और उनके निष्पादन स्थिति को मॉनिटर और प्रबंधित करें।</value>

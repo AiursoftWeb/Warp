@@ -43,7 +43,7 @@
     <value>建立短連結（curl）</value>
   </data>
   <data name="Create a new short link owned by your account using POST /api/links." xml:space="preserve">
-    <value>使用 POST /api/links 建立一個由您帳戶擁有嘅新短連結。</value>
+    <value>使用 POST /api/links 建立一個由您帳戶擁有的新短連結。</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>編輯</value>
@@ -73,7 +73,7 @@
     <value>請立即複製您的新 API 金鑰。之後將無法再查看！</value>
   </data>
   <data name="Retrieve all short links created under your account with GET /api/links." xml:space="preserve">
-    <value>使用 GET /api/links 擷取你帳戶下建立嘅所有短連結。</value>
+    <value>使用 GET /api/links 擷取您帳戶下建立的所有短連結。</value>
   </data>
   <data name="Select and copy the key manually." xml:space="preserve">
     <value>請手動選取並複製金鑰。</value>

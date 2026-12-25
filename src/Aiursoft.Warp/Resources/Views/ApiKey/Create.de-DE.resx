@@ -64,7 +64,7 @@
     <value>Schlüssel generieren</value>
   </data>
   <data name="Generate a personal credential to manage your Warp short links over the HTTP API." xml:space="preserve">
-    <value>Erstellen Sie eine persönliche Zugangsdaten, um Ihre Warp-Shortlinks über die HTTP-API zu verwalten.</value>
+    <value>Erstellen Sie persönliche Zugangsdaten, um Ihre Warp-Shortlinks über die HTTP-API zu verwalten.</value>
   </data>
   <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
     <value>Schlüssel laufen automatisch ab (maximal 100 Jahre). Sie können die Ablaufzeit später anpassen, ohne den Schlüssel zu rotieren.</value>

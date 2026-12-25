@@ -34,7 +34,7 @@
     <value>刪除帳戶資料</value>
   </data>
   <data name="Note about your Shortened Links:" xml:space="preserve">
-    <value>有關您嘅縮短連結：</value>
+    <value>關於您的短連結：</value>
   </data>
   <data name="This action will permanently erase your profile and API keys from our servers." xml:space="preserve">
     <value>此操作將永久從我們的伺服器中刪除您的個人資料和 API 金鑰。</value>

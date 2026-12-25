@@ -49,10 +49,10 @@
     <value>Το όνομα της εταιρείας ή του έργου. Π.χ. Aiursoft.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Το λογότυπο του έργου που εμφανίζεται στην ναβιγατόρια και τον πόδα. Υποστηρίζει jpg, png, svg.</value>
+    <value>Το λογότυπο του έργου που εμφανίζεται στη γραμμή πλοήγησης και στο υποσέλιδο. Υποστηρίζει jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Το όνομα του έργου που εμφανίζεται στην πρόσθετη εμφάνιση.</value>
+    <value>Το όνομα του έργου που εμφανίζεται στη διεπαφή χρήστη (frontend).</value>
   </data>
 
 </root>

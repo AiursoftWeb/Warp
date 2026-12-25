@@ -43,7 +43,7 @@
     <value>Ενεργή</value>
   </data>
   <data name="Active Keys" xml:space="preserve">
-    <value>Ενεργές Κλειδιά</value>
+    <value>Ενεργά Κλειδιά</value>
   </data>
   <data name="All" xml:space="preserve">
     <value>Όλα</value>
@@ -85,7 +85,7 @@
     <value>Ληγμένη</value>
   </data>
   <data name="Expired Keys" xml:space="preserve">
-    <value>Ληγμένες Κλειδιά</value>
+    <value>Ληγμένα Κλειδιά</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Λήγει</value>
@@ -133,7 +133,7 @@
     <value>Κανένα κλειδί API δεν ταιριάζει με τον τρέχοντα φίλτρο σας.</value>
   </data>
   <data name="Personal API keys grant access only to short links owned by your account. To rotate a key without downtime, create a replacement, update your client, and then delete the old key." xml:space="preserve">
-    <value>Οι προσωπικοί κλειστοί API δίνουν πρόσβαση μόνο σε σύντομους συνδέσμους που ανήκουν στον λογαριασμό σας. Για να ανακυκλώσετε έναν κλειδί χωρίς διακοπή λειτουργίας, δημιουργήστε έναν αντικαταστάτη, ενημερώστε τον πελάτη σας και στη συνέχεια διαγράψτε τον παλιό κλειδί.</value>
+    <value>Τα προσωπικά κλειδιά API παρέχουν πρόσβαση μόνο σε σύντομους συνδέσμους που ανήκουν στον λογαριασμό σας. Για να αντικαταστήσετε ένα κλειδί χωρίς διακοπή λειτουργίας, δημιουργήστε ένα νέο, ενημερώστε τον πελάτη σας και στη συνέχεια διαγράψτε το παλιό κλειδί.</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Προηγούμενο</value>
