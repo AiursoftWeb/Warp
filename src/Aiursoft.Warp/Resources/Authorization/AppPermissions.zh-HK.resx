@@ -58,7 +58,7 @@
     <value>容許檢視背景工作儀表板及管理作業。</value>
   </data>
   <data name="Allows viewing the global API key and documentation for how to use it." xml:space="preserve">
-    <value>允許查看全局 API 金鑰及使用文件的文件。</value>
+    <value>允許查看全域 API 金鑰及使用說明文件。</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
     <value>允許檢視所有權限及其分配給角色和使用者的清單。</value>
@@ -91,13 +91,13 @@
     <value>編輯用戶資料</value>
   </data>
   <data name="Grants permission to create new roles." xml:space="preserve">
-    <value>授予創建新角色嘅權限。</value>
+    <value>授予建立新角色的權限。</value>
   </data>
   <data name="Grants permission to create new user accounts." xml:space="preserve">
     <value>授予建立新用戶帳戶的權限。</value>
   </data>
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
-    <value>授予重啟應用程式實例嘅權限。可能會導致服務中斷，但所有設定同快取將會重新載入。</value>
+    <value>授予重新啟動應用程式實例的權限。可能會導致服務中斷，但所有設定及快取將會重新載入。</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
     <value>管理全域設定</value>

@@ -37,13 +37,13 @@
     <value>操作</value>
   </data>
   <data name="Actions for {0}" xml:space="preserve">
-    <value>{0} 嘅操作</value>
+    <value>{0} 的操作</value>
   </data>
   <data name="Active" xml:space="preserve">
     <value>啟用</value>
   </data>
   <data name="Active Keys" xml:space="preserve">
-    <value>啟用中密鑰</value>
+    <value>有效金鑰</value>
   </data>
   <data name="All" xml:space="preserve">
     <value>全部</value>
@@ -130,7 +130,7 @@
     <value>下一頁</value>
   </data>
   <data name="No API keys match your current filter." xml:space="preserve">
-    <value>冇任何 API 金鑰符合你目前嘅篩選條件。</value>
+    <value>沒有任何 API 金鑰符合您目前的篩選條件。</value>
   </data>
   <data name="Personal API keys grant access only to short links owned by your account. To rotate a key without downtime, create a replacement, update your client, and then delete the old key." xml:space="preserve">
     <value>個人 API 金鑰只可存取您帳戶所擁有的短連結。若要無中斷地更換金鑰，請先建立替代金鑰，更新您的客戶端，然後刪除舊金鑰。</value>

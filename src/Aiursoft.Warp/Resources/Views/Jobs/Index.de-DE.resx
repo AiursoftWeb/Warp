@@ -43,7 +43,7 @@
     <value>Auftragsname</value>
   </data>
   <data name="Last run" xml:space="preserve">
-    <value>Zuletzt ausgeführt:</value>
+    <value>Zuletzt ausgeführt</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
     <value>Überwachen und Verwalten von Hintergrund-Auftrags-Warteschlangen und deren Ausführungsstatus.</value>

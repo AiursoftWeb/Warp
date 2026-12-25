@@ -142,4 +142,10 @@
     <value>και το προεπιλεγμένο κωδικός πρόσβασης είναι:</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;Ανάπτυξη&lt;/strong&gt; οπουδήποτε</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>Το προεπιλεγμένο όνομα χρήστη είναι &lt;code&gt;admin&lt;/code&gt; και ο προεπιλεγμένος κωδικός πρόσβασης είναι &lt;code&gt;admin123&lt;/code&gt;.</value>
+  </data>
 </root>

@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="The selected new owner does not exist." xml:space="preserve">
-    <value>所選嘅新擁有者唔存在。</value>
+    <value>所選的新擁有者不存在。</value>
   </data>
   <data name="This custom code is already in use. Please choose another one." xml:space="preserve">
     <value>此自訂代碼已被使用。請選擇另一個。</value>

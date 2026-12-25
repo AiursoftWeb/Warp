@@ -67,7 +67,7 @@
     <value>สร้างข้อมูลรับรองส่วนบุคคลเพื่อจัดการลิงก์สั้น Warp ของคุณผ่าน HTTP API</value>
   </data>
   <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
-    <value>คีย์จะหมดอายุโดยอัตโนมัติ (สูงสุด 100 ปี) คุณสามารถปรับเวลาหมดอายุได้ในภายหลังโดยไม่ต้องหมุนคีย์</value>
+    <value>คีย์จะหมดอายุโดยอัตโนมัติ (สูงสุด 100 ปี) คุณสามารถปรับเวลาหมดอายุได้ในภายหลังโดยไม่ต้องหมุนเวียนคีย์</value>
   </data>
   <data name="Leave empty for no expiration." xml:space="preserve">
     <value>ปล่อยว่างไว้หากไม่ต้องการกำหนดวันหมดอายุ</value>

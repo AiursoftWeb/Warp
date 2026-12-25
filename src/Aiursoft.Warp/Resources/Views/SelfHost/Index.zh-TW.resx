@@ -70,7 +70,7 @@
     <value>映像</value>
   </data>
   <data name="Live Demo" xml:space="preserve">
-    <value>即時範例</value>
+    <value>即時展示</value>
   </data>
   <data name="Node.js" xml:space="preserve">
     <value>Node.js</value>
@@ -115,7 +115,7 @@
     <value>在 Visual Studio 中執行</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>自行主機</value>
+    <value>自架設</value>
   </data>
   <data name="That will start a web server at http://localhost:5000 and you can test the app." xml:space="preserve">
     <value>這將在 http://localhost:5000 啟動一個網頁伺服器，您就可以測試應用程式。</value>
@@ -142,4 +142,10 @@
     <value>且預設密碼為：</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;隨處&lt;/strong&gt;部署</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>預設使用者名稱為 &lt;code&gt;admin&lt;/code&gt;，預設密碼為 &lt;code&gt;admin123&lt;/code&gt;。</value>
+  </data>
 </root>

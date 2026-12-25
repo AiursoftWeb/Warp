@@ -58,7 +58,7 @@
     <value>ดำเนินการ `npm install` ที่โฟลเดอร์ `wwwroot</value>
   </data>
   <data name="First, install Docker. Then run the following commands in a Linux shell:" xml:space="preserve">
-    <value>ก่อนอื่น ติดตั้ง Docker จากนั้นรันคำสั่งต่อไปนี้ในชells ของ Linux:</value>
+    <value>ก่อนอื่น ติดตั้ง Docker จากนั้นรันคำสั่งต่อไปนี้ในเชลล์ของ Linux:</value>
   </data>
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
@@ -67,7 +67,7 @@
     <value>GitLab</value>
   </data>
   <data name="Image" xml:space="preserve">
-    <value>ภาพ</value>
+    <value>อิมเมจ</value>
   </data>
   <data name="Live Demo" xml:space="preserve">
     <value>ดูตัวอย่างแบบสด</value>
@@ -94,7 +94,7 @@
     <value>คุณสมบัติ</value>
   </data>
   <data name="Pull Request" xml:space="preserve">
-    <value>ขอร้องให้รวม</value>
+    <value>Pull Request</value>
   </data>
   <data name="Recommended" xml:space="preserve">
     <value>แนะนำ</value>
@@ -142,4 +142,10 @@
     <value>และรหัสผ่านเริ่มต้นคือ:</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;ติดตั้ง&lt;/strong&gt;ได้ทุกที่</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>ชื่อผู้ใช้เริ่มต้นคือ &lt;code&gt;admin&lt;/code&gt; และรหัสผ่านเริ่มต้นคือ &lt;code&gt;admin123&lt;/code&gt;</value>
+  </data>
 </root>

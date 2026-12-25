@@ -67,7 +67,7 @@
     <value>HTTP API를 통해 Warp 단축 링크를 관리할 수 있는 개인 자격 증명을 생성합니다.</value>
   </data>
   <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
-    <value>키는 자동으로 만료됩니다(최대 100년). 키를 회전하지 않고도 나중에 만료 시간을 조정할 수 있습니다.</value>
+    <value>키는 자동으로 만료됩니다(최대 100년). 키를 교체하지 않고도 나중에 만료 시간을 조정할 수 있습니다.</value>
   </data>
   <data name="Leave empty for no expiration." xml:space="preserve">
     <value>만료 없음을 원하면 비워두세요.</value>

@@ -133,7 +133,7 @@
     <value>瀏覽 http://localhost:5000。</value>
   </data>
   <data name="Warp is a simple short link service that can be deployed locally. Deploy this on your server, open Warp in your browser, and manage your short links instantly." xml:space="preserve">
-    <value>Warp 是一個簡單的短鏈接服務，可於本地部署。將它安裝於你的伺服器，於瀏覽器開啟 Warp，即時管理你的短鏈接。</value>
+    <value>Warp 是一個簡單的短連結服務，可於本地部署。將它安裝於你的伺服器，於瀏覽器開啟 Warp，即時管理你的短連結。</value>
   </data>
   <data name="We&apos;re interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
     <value>我們非常重視您的反饋！您可透過問題追蹤器提交建議或功能請求。</value>
@@ -142,4 +142,10 @@
     <value>和預設密碼是：</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;隨處&lt;/strong&gt;部署</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>預設用戶名稱為 &lt;code&gt;admin&lt;/code&gt;，預設密碼為 &lt;code&gt;admin123&lt;/code&gt;。</value>
+  </data>
 </root>

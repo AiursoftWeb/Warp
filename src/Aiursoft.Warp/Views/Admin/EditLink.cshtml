@@ -2,7 +2,6 @@
 @using Aiursoft.WebTools
 @using Microsoft.AspNetCore.Authorization
 @model Aiursoft.Warp.Models.AdminViewModels.EditLinkViewModel
-@inject IViewLocalizer Localizer
 @inject IAuthorizationService AuthorizationService
 @{
     var canDeleteAnyLink = (await AuthorizationService.AuthorizeAsync(User, AppPermissionNames.CanDeleteAnyLink)).Succeeded;

@@ -106,7 +106,7 @@
     <value>تشغيل يدويًا</value>
   </data>
   <data name="Run in Docker" xml:space="preserve">
-    <value>تشغيل في دوكسر</value>
+    <value>تشغيل في Docker</value>
   </data>
   <data name="Run in Ubuntu" xml:space="preserve">
     <value>تشغيل على أوبونتو</value>
@@ -142,4 +142,10 @@
     <value>وكلمة المرور الافتراضية هي:</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;انشر&lt;/strong&gt; في أي مكان</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>اسم المستخدم الافتراضي هو &lt;code&gt;admin&lt;/code&gt;، وكلمة المرور الافتراضية هي &lt;code&gt;admin123&lt;/code&gt;.</value>
+  </data>
 </root>

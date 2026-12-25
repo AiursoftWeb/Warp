@@ -91,7 +91,7 @@
     <value>Expire</value>
   </data>
   <data name="Expiring Soon" xml:space="preserve">
-    <value>Expiring Soon</value>
+    <value>Expire bientôt</value>
   </data>
   <data name="Expiring Soonest" xml:space="preserve">
     <value>Expiration la plus proche</value>

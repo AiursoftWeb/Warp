@@ -91,7 +91,7 @@
     <value>Caduca</value>
   </data>
   <data name="Expiring Soon" xml:space="preserve">
-    <value>Cadenas por vencer</value>
+    <value>Próximas a caducar</value>
   </data>
   <data name="Expiring Soonest" xml:space="preserve">
     <value>Expira antes</value>

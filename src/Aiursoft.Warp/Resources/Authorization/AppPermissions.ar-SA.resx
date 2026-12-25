@@ -61,7 +61,7 @@
     <value>يتيح رؤية مفتاح API العالمي والتوثيق الخاص بكيفية استخدامه.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>يسمح بعرض قائمة جميع الصلاحيات وتخصيصاتها للدورات والمستخدمين.</value>
+    <value>يسمح بعرض قائمة جميع الصلاحيات وتخصيصاتها للأدوار والمستخدمين.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>يسمح بعرض قائمة جميع المستخدمين.</value>
