@@ -21,6 +21,9 @@
       <data name=".NET 10 SDK" xml:space="preserve">
     <value>.NET 10 SDK</value>
   </data>
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;Desplegar&lt;/strong&gt; en cualquier lugar</value>
+  </data>
   <data name="About Warp" xml:space="preserve">
     <value>Acerca de Warp</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="The default username is:" xml:space="preserve">
     <value>El nombre de usuario predeterminado es:</value>
   </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>El nombre de usuario predeterminado es &lt;code&gt;admin&lt;/code&gt; y la contraseña predeterminada es &lt;code&gt;admin123&lt;/code&gt;.</value>
+  </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
     <value>La siguiente secuencia instalará o actualizará esta aplicación en su servidor Ubuntu. Compatible con Ubuntu 25.04.</value>
   </data>
@@ -142,10 +148,4 @@
     <value>y la contraseña predeterminada es:</value>
   </data>
 
-  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
-    <value>&lt;strong&gt;Desplegar&lt;/strong&gt; en cualquier lugar</value>
-  </data>
-  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
-    <value>El nombre de usuario predeterminado es &lt;code&gt;admin&lt;/code&gt; y la contraseña predeterminada es &lt;code&gt;admin123&lt;/code&gt;.</value>
-  </data>
 </root>

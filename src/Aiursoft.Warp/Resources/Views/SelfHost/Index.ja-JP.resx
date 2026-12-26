@@ -21,6 +21,9 @@
       <data name=".NET 10 SDK" xml:space="preserve">
     <value>.NET 10 SDK</value>
   </data>
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>どこでも&lt;strong&gt;デプロイ&lt;/strong&gt;</value>
+  </data>
   <data name="About Warp" xml:space="preserve">
     <value>Warpについて</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="The default username is:" xml:space="preserve">
     <value>デフォルトのユーザー名は：</value>
   </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>デフォルトのユーザー名は &lt;code&gt;admin&lt;/code&gt;、デフォルトのパスワードは &lt;code&gt;admin123&lt;/code&gt; です。</value>
+  </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
     <value>以下のスクリプトは、Ubuntuサーバーにこのアプリをインストール/更新します。Ubuntu 25.04をサポートしています。</value>
   </data>
@@ -142,10 +148,4 @@
     <value>およびデフォルトのパスワードは：</value>
   </data>
 
-  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
-    <value>どこでも&lt;strong&gt;デプロイ&lt;/strong&gt;</value>
-  </data>
-  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
-    <value>デフォルトのユーザー名は &lt;code&gt;admin&lt;/code&gt;、デフォルトのパスワードは &lt;code&gt;admin123&lt;/code&gt; です。</value>
-  </data>
 </root>
