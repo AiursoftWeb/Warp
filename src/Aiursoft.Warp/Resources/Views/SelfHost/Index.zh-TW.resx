@@ -21,6 +21,9 @@
       <data name=".NET 10 SDK" xml:space="preserve">
     <value>.NET 10 SDK</value>
   </data>
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;隨處&lt;/strong&gt;部署</value>
+  </data>
   <data name="About Warp" xml:space="preserve">
     <value>關於 Warp</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="The default username is:" xml:space="preserve">
     <value>預設使用者名稱是：</value>
   </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>預設使用者名稱為 &lt;code&gt;admin&lt;/code&gt;，預設密碼為 &lt;code&gt;admin123&lt;/code&gt;。</value>
+  </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
     <value>以下指令將在您的 Ubuntu 伺服器上安裝/更新此應用程式。支援 Ubuntu 25.04。</value>
   </data>
@@ -142,10 +148,4 @@
     <value>且預設密碼為：</value>
   </data>
 
-  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
-    <value>&lt;strong&gt;隨處&lt;/strong&gt;部署</value>
-  </data>
-  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
-    <value>預設使用者名稱為 &lt;code&gt;admin&lt;/code&gt;，預設密碼為 &lt;code&gt;admin123&lt;/code&gt;。</value>
-  </data>
 </root>

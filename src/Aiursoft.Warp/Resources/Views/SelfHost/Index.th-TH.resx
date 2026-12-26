@@ -21,6 +21,9 @@
       <data name=".NET 10 SDK" xml:space="preserve">
     <value>.NET 10 SDK</value>
   </data>
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;ติดตั้ง&lt;/strong&gt;ได้ทุกที่</value>
+  </data>
   <data name="About Warp" xml:space="preserve">
     <value>เกี่ยวกับ Warp</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="The default username is:" xml:space="preserve">
     <value>ชื่อผู้ใช้เริ่มต้นคือ:</value>
   </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>ชื่อผู้ใช้เริ่มต้นคือ &lt;code&gt;admin&lt;/code&gt; และรหัสผ่านเริ่มต้นคือ &lt;code&gt;admin123&lt;/code&gt;</value>
+  </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
     <value>สคริปต์ต่อไปนี้จะติดตั้งหรืออัปเดตแอปนี้บนเซิร์ฟเวอร์ Ubuntu ของคุณ รองรับ Ubuntu 25.04</value>
   </data>
@@ -142,10 +148,4 @@
     <value>และรหัสผ่านเริ่มต้นคือ:</value>
   </data>
 
-  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
-    <value>&lt;strong&gt;ติดตั้ง&lt;/strong&gt;ได้ทุกที่</value>
-  </data>
-  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
-    <value>ชื่อผู้ใช้เริ่มต้นคือ &lt;code&gt;admin&lt;/code&gt; และรหัสผ่านเริ่มต้นคือ &lt;code&gt;admin123&lt;/code&gt;</value>
-  </data>
 </root>

@@ -21,6 +21,9 @@
       <data name=".NET 10 SDK" xml:space="preserve">
     <value>.NET 10 SDK</value>
   </data>
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;Udploy&lt;/strong&gt; overalt</value>
+  </data>
   <data name="About Warp" xml:space="preserve">
     <value>Om Warp</value>
   </data>
@@ -122,6 +125,9 @@
   </data>
   <data name="The default username is:" xml:space="preserve">
     <value>Standardbrugernavn er:</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>Brugernavnet er standardmæssigt: &lt;code&gt;admin&lt;/code&gt;, og adgangskoden er standardmæssigt: &lt;code&gt;admin123&lt;/code&gt;.</value>
   </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
     <value>Følgende script installerer/opdaterer denne app på din Ubuntu-server. Støtter Ubuntu 25.04.</value>
