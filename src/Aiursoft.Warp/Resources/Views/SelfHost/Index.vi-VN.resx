@@ -25,7 +25,7 @@
     <value>Giới thiệu về Warp</value>
   </data>
   <data name="Always create a personal fork before submitting PRs." xml:space="preserve">
-    <value>Luôn tạo một nhánh riêng cá nhân trước khi gửi yêu cầu kéo.</value>
+    <value>Luôn tạo một bản fork cá nhân trước khi gửi PR.</value>
   </data>
   <data name="Anywhere" xml:space="preserve">
     <value>Mọi nơi</value>
@@ -67,7 +67,7 @@
     <value>GitLab</value>
   </data>
   <data name="Image" xml:space="preserve">
-    <value>Hình ảnh</value>
+    <value>Image</value>
   </data>
   <data name="Live Demo" xml:space="preserve">
     <value>Demo trực tiếp</value>
