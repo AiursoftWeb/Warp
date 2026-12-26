@@ -25,7 +25,7 @@
     <value>حول Warp</value>
   </data>
   <data name="Always create a personal fork before submitting PRs." xml:space="preserve">
-    <value>ابقَ دائمًا تنشئ نسخة شخصية قبل إرسال طلبات الدمج.</value>
+    <value>أنشئ دائمًا نسخة متفرعة شخصية (fork) قبل إرسال طلبات الدمج.</value>
   </data>
   <data name="Anywhere" xml:space="preserve">
     <value>أينما كان</value>
@@ -124,7 +124,7 @@
     <value>اسم المستخدم الافتراضي هو:</value>
   </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
-    <value>النص البرمجي التالي سيقوم بتثبيت/تحديث هذه التطبيق على خادم Ubuntu الخاص بك. يدعم Ubuntu 25.04.</value>
+    <value>النص البرمجي التالي سيقوم بتثبيت/تحديث هذا التطبيق على خادم Ubuntu الخاص بك. يدعم Ubuntu 25.04.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>القيمة</value>

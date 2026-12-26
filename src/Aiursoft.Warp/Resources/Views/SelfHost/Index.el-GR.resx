@@ -37,7 +37,7 @@
     <value>Διαδρομή ρυθμίσεων</value>
   </data>
   <data name="Container Context" xml:space="preserve">
-    <value>Περιβάλλον δοχείου</value>
+    <value>Πλαίσιο κοντέινερ</value>
   </data>
   <data name="Contribute" xml:space="preserve">
     <value>Συνεισφορά</value>
@@ -79,7 +79,7 @@
     <value>Ανοίξτε το αρχείο `.sln`.</value>
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
-    <value>Ή με έναν προσαρμοσμένο θύρα:</value>
+    <value>Ή με μια προσαρμοσμένη θύρα:</value>
   </data>
   <data name="Ports" xml:space="preserve">
     <value>Θύρες</value>
@@ -139,7 +139,7 @@
     <value>Ενδιαφερόμαστε για την ανταπόκρισή σας! Μπορείτε να υποβάλετε μια πρόταση ή αίτημα για νέα χαρακτηριστικά μέσω του συστήματος ελέγχου προβλημάτων.</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
-    <value>και το προεπιλεγμένο κωδικός πρόσβασης είναι:</value>
+    <value>και ο προεπιλεγμένος κωδικός πρόσβασης είναι:</value>
   </data>
 
   <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">

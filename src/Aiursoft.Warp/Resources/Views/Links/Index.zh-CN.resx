@@ -46,7 +46,7 @@
     <value>已过期</value>
   </data>
   <data name="Expires at" xml:space="preserve">
-    <value>将于</value>
+    <value>过期时间</value>
   </data>
   <data name="Link Info" xml:space="preserve">
     <value>链接信息</value>

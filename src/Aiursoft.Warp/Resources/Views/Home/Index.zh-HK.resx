@@ -193,7 +193,7 @@
     <value>留空即可公開此連結。若填寫，連結將設為私人。</value>
   </data>
   <data name="Link Shorter" xml:space="preserve">
-    <value>短連結生成器</value>
+    <value>短連結產生器</value>
   </data>
   <data name="Link expires after reaching this limit." xml:space="preserve">
     <value>連結在達到此限制後失效。</value>
